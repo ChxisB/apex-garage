@@ -1,0 +1,2422 @@
+[orb_scene format=3]
+
+[ext_resource type="GraphScript" path="res://garage.ograph" id="e1"]
+[ext_resource type="PackedScene" path="res://garage.glb" id="e2"]
+[ext_resource type="PackedScene" path="res://lights.glb" id="e3"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_altezza.glb" id="e4"]
+[ext_resource type="PackedScene" path="res://cars/porsche_wheel_front.glb" id="e5"]
+[ext_resource type="PackedScene" path="res://cars/porsche_wheel_rear.glb" id="e6"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_mpv.glb" id="e7"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_suv.glb" id="e8"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_delivery.glb" id="e9"]
+[ext_resource type="PackedScene" path="res://cars/centenario_body.glb" id="e10"]
+[ext_resource type="PackedScene" path="res://cars/centenario_w0.glb" id="e11"]
+[ext_resource type="PackedScene" path="res://cars/centenario_w1.glb" id="e12"]
+[ext_resource type="PackedScene" path="res://cars/centenario_w2.glb" id="e13"]
+[ext_resource type="PackedScene" path="res://cars/centenario_w3.glb" id="e14"]
+[ext_resource type="PackedScene" path="res://cars/katana_body.glb" id="e15"]
+[ext_resource type="PackedScene" path="res://cars/katana_w0.glb" id="e16"]
+[ext_resource type="PackedScene" path="res://cars/katana_w1.glb" id="e17"]
+[ext_resource type="PackedScene" path="res://cars/katana_w2.glb" id="e18"]
+[ext_resource type="PackedScene" path="res://cars/katana_w3.glb" id="e19"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_m8.glb" id="e20"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_turbo.glb" id="e21"]
+[ext_resource type="PackedScene" path="res://cars/porsche_cabin.glb" id="e22"]
+[ext_resource type="PackedScene" path="res://cars/escalade_body.glb" id="e23"]
+[ext_resource type="PackedScene" path="res://cars/escalade_w0.glb" id="e24"]
+[ext_resource type="PackedScene" path="res://cars/escalade_w1.glb" id="e25"]
+[ext_resource type="PackedScene" path="res://cars/escalade_w2.glb" id="e26"]
+[ext_resource type="PackedScene" path="res://cars/escalade_w3.glb" id="e27"]
+[ext_resource type="PackedScene" path="res://cars/rosso_body.glb" id="e28"]
+[ext_resource type="PackedScene" path="res://cars/rosso_w0.glb" id="e29"]
+[ext_resource type="PackedScene" path="res://cars/rosso_w1.glb" id="e30"]
+[ext_resource type="PackedScene" path="res://cars/rosso_w2.glb" id="e31"]
+[ext_resource type="PackedScene" path="res://cars/rosso_w3.glb" id="e32"]
+[ext_resource type="PackedScene" path="res://cars/supra_body.glb" id="e33"]
+[ext_resource type="PackedScene" path="res://cars/supra_w0.glb" id="e34"]
+[ext_resource type="PackedScene" path="res://cars/supra_w1.glb" id="e35"]
+[ext_resource type="PackedScene" path="res://cars/supra_w2.glb" id="e36"]
+[ext_resource type="PackedScene" path="res://cars/supra_w3.glb" id="e37"]
+[ext_resource type="PackedScene" path="res://cars/gtr_body.glb" id="e38"]
+[ext_resource type="PackedScene" path="res://cars/gtr_w0.glb" id="e39"]
+[ext_resource type="PackedScene" path="res://cars/gtr_w1.glb" id="e40"]
+[ext_resource type="PackedScene" path="res://cars/gtr_w2.glb" id="e41"]
+[ext_resource type="PackedScene" path="res://cars/gtr_w3.glb" id="e42"]
+[ext_resource type="PackedScene" path="res://cars/skyline_body.glb" id="e43"]
+[ext_resource type="PackedScene" path="res://cars/skyline_w0.glb" id="e44"]
+[ext_resource type="PackedScene" path="res://cars/skyline_w1.glb" id="e45"]
+[ext_resource type="PackedScene" path="res://cars/skyline_w2.glb" id="e46"]
+[ext_resource type="PackedScene" path="res://cars/skyline_w3.glb" id="e47"]
+[ext_resource type="PackedScene" path="res://cars/furai_body.glb" id="e48"]
+[ext_resource type="PackedScene" path="res://cars/furai_w0.glb" id="e49"]
+[ext_resource type="PackedScene" path="res://cars/furai_w1.glb" id="e50"]
+[ext_resource type="PackedScene" path="res://cars/furai_w2.glb" id="e51"]
+[ext_resource type="PackedScene" path="res://cars/furai_w3.glb" id="e52"]
+[ext_resource type="PackedScene" path="res://cars/veneno_body.glb" id="e53"]
+[ext_resource type="PackedScene" path="res://cars/veneno_w0.glb" id="e54"]
+[ext_resource type="PackedScene" path="res://cars/veneno_w1.glb" id="e55"]
+[ext_resource type="PackedScene" path="res://cars/veneno_w2.glb" id="e56"]
+[ext_resource type="PackedScene" path="res://cars/veneno_w3.glb" id="e57"]
+[ext_resource type="Texture2D" path="res://cars/zhiguli-gray.png" id="e58"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_zhiguli.glb" id="e59"]
+[ext_resource type="Texture2D" path="res://cars/zhiguli-blue.png" id="e60"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_zhiguli_blue.glb" id="e61"]
+[ext_resource type="Texture2D" path="res://cars/zhiguli-green.png" id="e62"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_zhiguli_green.glb" id="e63"]
+[ext_resource type="Texture2D" path="res://cars/zhiguli-red.jpg" id="e64"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_zhiguli_red.glb" id="e65"]
+[ext_resource type="PackedScene" path="res://cars/vehicle_mustang.glb" id="e66"]
+[ext_resource type="PackedScene" path="res://cars/mclaren_body.glb" id="e67"]
+[ext_resource type="PackedScene" path="res://cars/mclaren_w0.glb" id="e68"]
+[ext_resource type="PackedScene" path="res://cars/mclaren_w1.glb" id="e69"]
+[ext_resource type="PackedScene" path="res://cars/mclaren_w2.glb" id="e70"]
+[ext_resource type="PackedScene" path="res://cars/mclaren_w3.glb" id="e71"]
+[ext_resource type="PackedScene" path="res://cars/velora_body.glb" id="e72"]
+[ext_resource type="PackedScene" path="res://cars/velora_w0.glb" id="e73"]
+[ext_resource type="PackedScene" path="res://cars/velora_w1.glb" id="e74"]
+[ext_resource type="PackedScene" path="res://cars/velora_w2.glb" id="e75"]
+[ext_resource type="PackedScene" path="res://cars/velora_w3.glb" id="e76"]
+[ext_resource type="PackedScene" path="res://cars/raijin_body.glb" id="e77"]
+[ext_resource type="PackedScene" path="res://cars/raijin_w0.glb" id="e78"]
+[ext_resource type="PackedScene" path="res://cars/raijin_w1.glb" id="e79"]
+[ext_resource type="PackedScene" path="res://cars/raijin_w2.glb" id="e80"]
+[ext_resource type="PackedScene" path="res://cars/raijin_w3.glb" id="e81"]
+[ext_resource type="PackedScene" path="res://cars/tachyon_body.glb" id="e82"]
+[ext_resource type="PackedScene" path="res://cars/tachyon_w0.glb" id="e83"]
+[ext_resource type="PackedScene" path="res://cars/tachyon_w1.glb" id="e84"]
+[ext_resource type="PackedScene" path="res://cars/tachyon_w2.glb" id="e85"]
+[ext_resource type="PackedScene" path="res://cars/tachyon_w3.glb" id="e86"]
+[ext_resource type="AudioStreamWAV" path="res://sounds/hum.wav" id="e87"]
+[ext_resource type="AudioStreamWAV" path="res://sounds/music.wav" id="e88"]
+[ext_resource type="FontFile" path="res://fonts/barlow.ttf" id="e89"]
+
+[sub_resource type="Environment" id="s1"]
+background_mode = 1
+background_color = Color(0.01, 0.01, 0.015, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.75, 0.8, 1, 1)
+ambient_light_energy = 0.22
+tonemap_mode = 3
+tonemap_white = 8.0
+ssao_enabled = true
+ssao_intensity = 1.6
+ssr_enabled = true
+glow_enabled = true
+glow_intensity = 0.4
+glow_bloom = 0.03
+glow_hdr_threshold = 1.0
+glow_blend_mode = 1
+
+[sub_resource type="Shader" id="s2"]
+code = "shader_type spatial;\nuniform vec3 paint : source_color = vec3(0.38, 0.42, 0.26);\n// The game draws wheel rims with a near mirror coat, so role 19 turns bright when this is 1.\nuniform float rim = 0.0;\n// The Zhiguli cars are one painted atlas. Role 12 samples it for every part of the body.\nuniform sampler2D skin : source_color, filter_linear_mipmap, repeat_enable;\nvarying float role;\nvarying float lift;\n\nvoid vertex() {\n\trole = floor(COLOR.r * 255.0 + 0.5);\n\tlift = VERTEX.y;\n}\n\nvoid fragment() {\n\tint k = int(role + 0.5);\n\tvec3 base = paint;\n\tfloat rough = 0.159;\n\tfloat metal = 0.63;\n\tvec3 glow = vec3(0.0);\n\tif (k == 12) { base = texture(skin, UV).rgb; rough = 0.55; metal = 0.15; }\n\telse if (k == 2) { base = vec3(0.008, 0.016, 0.023); rough = 0.098; metal = 0.07; }\n\telse if (k == 3) { base = vec3(0.010, 0.011, 0.013); rough = 0.66; metal = 0.0; }\n\telse if (k == 4) { base = vec3(0.61, 0.614, 0.608); rough = 0.088; metal = 0.965; }\n\telse if (k == 5) { base = vec3(0.071, 0.091, 0.109); rough = 0.17; metal = 0.28; }\n\telse if (k == 6 || k == 11 || k == 13) { base = vec3(0.205, 0.003, 0.006); rough = 0.16; metal = 0.34; }\n\telse if (k == 7 || k == 8) { base = vec3(0.193, 0.061, 0.004); }\n\telse if (k == 9) { base = vec3(0.054, 0.048, 0.045); rough = 0.46; metal = 0.54; }\n\telse if (k == 14) { base = vec3(0.764, 0.738, 0.66); rough = 0.385; metal = 0.115; }\n\telse if (k == 15) { base = vec3(0.002, 0.049, 0.217); rough = 0.41; metal = 0.14; }\n\telse if (k == 16) { base = vec3(0.68, 0.7, 0.72); rough = 0.35; metal = 0.21; }\n\telse if (k == 17) { base = vec3(0.54, 0.122, 0.003); }\n\telse if (k == 18) { base = vec3(0.32, 0.34, 0.36); rough = 0.48; metal = 0.19; }\n\telse if (k == 19) { base = mix(vec3(0.009, 0.014, 0.018), vec3(0.55, 0.56, 0.58), rim); rough = 0.143; metal = mix(0.31, 0.95, rim); }\n\tif (k != 9 && k != 4) { base *= mix(0.58, 1.0, smoothstep(0.12, 0.65, lift)); }\n\tALBEDO = base;\n\tROUGHNESS = rough;\n\tMETALLIC = metal;\n\tEMISSION = glow;\n\tif (k == 1 || k == 20) { CLEARCOAT = 1.0; CLEARCOAT_ROUGHNESS = 0.04; }\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s3"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.537255, 0.6, 0.666667, 1)
+shader_parameter/rim = 0.0
+
+[sub_resource type="ShaderMaterial" id="s4"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s5"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.870588, 0.858824, 0.827451, 1)
+shader_parameter/rim = 0.0
+
+[sub_resource type="ShaderMaterial" id="s6"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s7"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.160784, 0.223529, 0.278431, 1)
+shader_parameter/rim = 0.0
+
+[sub_resource type="ShaderMaterial" id="s8"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s9"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.94902, 0.94902, 0.921569, 1)
+shader_parameter/rim = 0.0
+
+[sub_resource type="ShaderMaterial" id="s10"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s11"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.133333, 0.337255, 0.584314, 1)
+shader_parameter/rim = 0.0
+
+[sub_resource type="ShaderMaterial" id="s12"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s13"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.32549, 0.337255, 0.231373, 1)
+shader_parameter/rim = 0.0
+
+[sub_resource type="ShaderMaterial" id="s14"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s15"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.666667, 0.65098, 0.647059, 1)
+shader_parameter/rim = 0.0
+shader_parameter/skin = ExtResource("e58")
+
+[sub_resource type="ShaderMaterial" id="s16"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s17"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.666667, 0.65098, 0.647059, 1)
+shader_parameter/rim = 0.0
+shader_parameter/skin = ExtResource("e60")
+
+[sub_resource type="ShaderMaterial" id="s18"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s19"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.666667, 0.65098, 0.647059, 1)
+shader_parameter/rim = 0.0
+shader_parameter/skin = ExtResource("e62")
+
+[sub_resource type="ShaderMaterial" id="s20"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s21"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.666667, 0.65098, 0.647059, 1)
+shader_parameter/rim = 0.0
+shader_parameter/skin = ExtResource("e64")
+
+[sub_resource type="ShaderMaterial" id="s22"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="ShaderMaterial" id="s23"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.87451, 0.541176, 0.0666667, 1)
+shader_parameter/rim = 0.0
+
+[sub_resource type="ShaderMaterial" id="s24"]
+shader = SubResource("s2")
+shader_parameter/paint = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/rim = 1.0
+
+[sub_resource type="StyleBoxFlat" id="s25"]
+bg_color = Color(0.03, 0.03, 0.04, 0.84)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 19
+content_margin_right = 19
+content_margin_top = 10
+content_margin_bottom = 10
+
+[sub_resource type="Shader" id="s26"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s27"]
+shader = SubResource("s26")
+shader_parameter/foot = 20.3
+
+[sub_resource type="FontVariation" id="s28"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s29"]
+bg_color = Color(1, 0.89, 0, 1)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 19
+content_margin_right = 19
+content_margin_top = 10
+content_margin_bottom = 10
+
+[sub_resource type="Shader" id="s30"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s31"]
+shader = SubResource("s30")
+shader_parameter/foot = 22.7
+
+[sub_resource type="FontVariation" id="s32"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s33"]
+bg_color = Color(0.03, 0.03, 0.04, 0.84)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 19
+content_margin_right = 19
+content_margin_top = 10
+content_margin_bottom = 10
+
+[sub_resource type="Shader" id="s34"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s35"]
+shader = SubResource("s34")
+shader_parameter/foot = 18.5
+
+[sub_resource type="FontVariation" id="s36"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s37"]
+bg_color = Color(0.03, 0.03, 0.04, 0.84)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 19
+content_margin_right = 19
+content_margin_top = 10
+content_margin_bottom = 10
+
+[sub_resource type="Shader" id="s38"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s39"]
+shader = SubResource("s38")
+shader_parameter/foot = 18.5
+
+[sub_resource type="FontVariation" id="s40"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s41"]
+bg_color = Color(0.03, 0.03, 0.04, 0.84)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 19
+content_margin_right = 19
+content_margin_top = 10
+content_margin_bottom = 10
+
+[sub_resource type="Shader" id="s42"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s43"]
+shader = SubResource("s42")
+shader_parameter/foot = 19.7
+
+[sub_resource type="FontVariation" id="s44"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s45"]
+bg_color = Color(0.03, 0.03, 0.04, 0.84)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 19
+content_margin_right = 19
+content_margin_top = 10
+content_margin_bottom = 10
+
+[sub_resource type="Shader" id="s46"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s47"]
+shader = SubResource("s46")
+shader_parameter/foot = 19.7
+
+[sub_resource type="FontVariation" id="s48"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="Gradient" id="s49"]
+offsets = PackedFloat32Array(0.0, 0.3, 0.62)
+colors = PackedColorArray(0.0, 0.0, 0.0, 0.92, 0.0, 0.0, 0.0, 0.62, 0.0, 0.0, 0.0, 0.0)
+
+[sub_resource type="GradientTexture2D" id="s50"]
+gradient = SubResource("s49")
+width = 256
+height = 256
+fill_from = Vector2(0, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="s51"]
+offsets = PackedFloat32Array(0.0, 0.4)
+colors = PackedColorArray(0.0, 0.0, 0.0, 0.8, 0.0, 0.0, 0.0, 0.0)
+
+[sub_resource type="GradientTexture2D" id="s52"]
+gradient = SubResource("s51")
+width = 256
+height = 256
+fill_from = Vector2(0, 1)
+fill_to = Vector2(0, 0.6)
+
+[sub_resource type="FontVariation" id="s53"]
+base_font = ExtResource("e89")
+spacing_glyph = 4
+variation_embolden = 0.2
+
+[sub_resource type="Shader" id="s54"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s55"]
+shader = SubResource("s54")
+shader_parameter/foot = 13.0
+
+[sub_resource type="Shader" id="s56"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s57"]
+shader = SubResource("s56")
+shader_parameter/foot = 17.0
+
+[sub_resource type="StyleBoxFlat" id="s58"]
+bg_color = Color(1, 0.89, 0, 1)
+content_margin_left = 17
+content_margin_right = 17
+content_margin_top = 4
+content_margin_bottom = 4
+
+[sub_resource type="FontVariation" id="s59"]
+base_font = ExtResource("e89")
+spacing_glyph = 3
+variation_embolden = 0.4
+
+[sub_resource type="FontVariation" id="s60"]
+base_font = ExtResource("e89")
+spacing_glyph = -2
+variation_embolden = 0.6
+
+[sub_resource type="Shader" id="s61"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s62"]
+shader = SubResource("s61")
+shader_parameter/foot = 117.0
+
+[sub_resource type="StyleBoxFlat" id="s63"]
+bg_color = Color(0.97, 0.97, 0.97, 1)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 26
+
+[sub_resource type="StyleBoxFlat" id="s64"]
+bg_color = Color(1, 0.89, 0, 1)
+border_width_left = 4
+border_color = Color(0.97, 0.97, 0.97, 1)
+content_margin_left = 26
+
+[sub_resource type="Shader" id="s65"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s66"]
+shader = SubResource("s65")
+shader_parameter/foot = 36.5
+
+[sub_resource type="FontVariation" id="s67"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s68"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_right = 2
+border_width_top = 2
+border_width_bottom = 2
+border_color = Color(0.035, 0.035, 0.045, 1)
+content_margin_left = 6
+content_margin_right = 6
+
+[sub_resource type="StyleBoxFlat" id="s69"]
+bg_color = Color(0.03, 0.03, 0.04, 0.84)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 22
+
+[sub_resource type="StyleBoxFlat" id="s70"]
+bg_color = Color(0.97, 0.97, 0.97, 1)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 22
+
+[sub_resource type="Shader" id="s71"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s72"]
+shader = SubResource("s71")
+shader_parameter/foot = 29.0
+
+[sub_resource type="FontVariation" id="s73"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s74"]
+bg_color = Color(0.03, 0.03, 0.04, 0.84)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 22
+
+[sub_resource type="StyleBoxFlat" id="s75"]
+bg_color = Color(0.97, 0.97, 0.97, 1)
+border_width_left = 4
+border_color = Color(1, 0.89, 0, 1)
+content_margin_left = 22
+
+[sub_resource type="Shader" id="s76"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s77"]
+shader = SubResource("s76")
+shader_parameter/foot = 29.0
+
+[sub_resource type="FontVariation" id="s78"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="StyleBoxFlat" id="s79"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="Shader" id="s80"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s81"]
+shader = SubResource("s80")
+shader_parameter/foot = 17.0
+
+[sub_resource type="FontVariation" id="s82"]
+base_font = ExtResource("e89")
+spacing_glyph = 2
+variation_embolden = 0.35
+
+[sub_resource type="FontVariation" id="s83"]
+base_font = ExtResource("e89")
+spacing_glyph = 3
+variation_embolden = 0.4
+
+[sub_resource type="Shader" id="s84"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s85"]
+shader = SubResource("s84")
+shader_parameter/foot = 14.0
+
+[sub_resource type="FontVariation" id="s86"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.6
+
+[sub_resource type="Shader" id="s87"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s88"]
+shader = SubResource("s87")
+shader_parameter/foot = 60.0
+
+[sub_resource type="FontVariation" id="s89"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="Shader" id="s90"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s91"]
+shader = SubResource("s90")
+shader_parameter/foot = 15.0
+
+[sub_resource type="FontVariation" id="s92"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.1
+
+[sub_resource type="Shader" id="s93"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s94"]
+shader = SubResource("s93")
+shader_parameter/foot = 16.0
+
+[sub_resource type="FontVariation" id="s95"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="Shader" id="s96"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s97"]
+shader = SubResource("s96")
+shader_parameter/foot = 15.0
+
+[sub_resource type="FontVariation" id="s98"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.1
+
+[sub_resource type="Shader" id="s99"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s100"]
+shader = SubResource("s99")
+shader_parameter/foot = 16.0
+
+[sub_resource type="FontVariation" id="s101"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="Shader" id="s102"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s103"]
+shader = SubResource("s102")
+shader_parameter/foot = 15.0
+
+[sub_resource type="FontVariation" id="s104"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.1
+
+[sub_resource type="Shader" id="s105"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s106"]
+shader = SubResource("s105")
+shader_parameter/foot = 16.0
+
+[sub_resource type="FontVariation" id="s107"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="Shader" id="s108"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s109"]
+shader = SubResource("s108")
+shader_parameter/foot = 15.0
+
+[sub_resource type="FontVariation" id="s110"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.1
+
+[sub_resource type="Shader" id="s111"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s112"]
+shader = SubResource("s111")
+shader_parameter/foot = 16.0
+
+[sub_resource type="FontVariation" id="s113"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="Shader" id="s114"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s115"]
+shader = SubResource("s114")
+shader_parameter/foot = 15.0
+
+[sub_resource type="FontVariation" id="s116"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.1
+
+[sub_resource type="Shader" id="s117"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s118"]
+shader = SubResource("s117")
+shader_parameter/foot = 16.0
+
+[sub_resource type="FontVariation" id="s119"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.35
+
+[sub_resource type="Shader" id="s120"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s121"]
+shader = SubResource("s120")
+shader_parameter/foot = 15.0
+
+[sub_resource type="FontVariation" id="s122"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.1
+
+[sub_resource type="Shader" id="s123"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s124"]
+shader = SubResource("s123")
+shader_parameter/foot = 16.0
+
+[sub_resource type="FontVariation" id="s125"]
+base_font = ExtResource("e89")
+spacing_glyph = 3
+variation_embolden = 0.2
+
+[sub_resource type="Shader" id="s126"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s127"]
+shader = SubResource("s126")
+shader_parameter/foot = 13.0
+
+[sub_resource type="FontVariation" id="s128"]
+base_font = ExtResource("e89")
+spacing_glyph = 0
+variation_embolden = 0.6
+
+[sub_resource type="Shader" id="s129"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s130"]
+shader = SubResource("s129")
+shader_parameter/foot = 52.0
+
+[sub_resource type="FontVariation" id="s131"]
+base_font = ExtResource("e89")
+spacing_glyph = 3
+variation_embolden = 0.2
+
+[sub_resource type="Shader" id="s132"]
+code = "shader_type canvas_item;\nuniform float lean = 0.24;\nuniform float foot = 100.0;\n\nvoid vertex() {\n\tVERTEX.x -= (VERTEX.y - foot) * lean;\n}\n"
+
+[sub_resource type="ShaderMaterial" id="s133"]
+shader = SubResource("s132")
+shader_parameter/foot = 13.0
+
+[node name="Main" type="Entity3D"]
+
+[node name="Rules" type="Entity" parent="."]
+script = ExtResource("e1")
+
+[node name="Sky" type="WorldEnvironment" parent="."]
+environment = SubResource("s1")
+
+[node name="Garage" instance=ExtResource("e2") parent="."]
+
+[node name="Light fittings" type="Entity3D" parent="."]
+
+[node name="Fittings 00" instance=ExtResource("e3") parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Lamp 00-19" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 3.8, -19)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Lamp 00-12" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 3.8, -12.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Fittings 01" instance=ExtResource("e3") parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15.9)
+
+[node name="Lamp 01-19" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 3.8, -3.1)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Lamp 01-12" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 3.8, 3.4)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Fittings 10" instance=ExtResource("e3") parent="Light fittings"]
+transform = Transform3D(0.55, 0, 0, 0, 1, 0, 0, 0, 1, -17.7, 0, 0)
+
+[node name="Lamp 10-19" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.865, 3.8, -19)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Lamp 10-12" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.865, 3.8, -12.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Fittings 11" instance=ExtResource("e3") parent="Light fittings"]
+transform = Transform3D(0.55, 0, 0, 0, 1, 0, 0, 0, 1, -17.7, 0, 15.9)
+
+[node name="Lamp 11-19" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.865, 3.8, -3.1)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Lamp 11-12" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.865, 3.8, 3.4)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Fittings 20" instance=ExtResource("e3") parent="Light fittings"]
+transform = Transform3D(0.55, 0, 0, 0, 1, 0, 0, 0, 1, 17.7, 0, 0)
+
+[node name="Lamp 20-19" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.535, 3.8, -19)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Lamp 20-12" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.535, 3.8, -12.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Fittings 21" instance=ExtResource("e3") parent="Light fittings"]
+transform = Transform3D(0.55, 0, 0, 0, 1, 0, 0, 0, 1, 17.7, 0, 15.9)
+
+[node name="Lamp 21-19" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.535, 3.8, -3.1)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Lamp 21-12" type="OmniLight3D" parent="Light fittings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.535, 3.8, 3.4)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 11.0
+shadow_enabled = false
+
+[node name="Spot" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 5.6, -16)
+light_color = Color(1, 0.97, 0.92, 1)
+light_energy = 11.0
+spot_range = 12.0
+spot_angle = 42.0
+spot_attenuation = 1.1
+shadow_enabled = true
+
+[node name="Key" type="SpotLight3D" parent="."]
+transform = Transform3D(0.743294, 0.190647, -0.641223, 0, 0.958531, 0.284988, 0.668965, -0.21183, 0.71247, -4.5, 2.6, -11)
+light_color = Color(1, 0.93, 0.84, 1)
+light_energy = 7.0
+spot_range = 14.0
+spot_angle = 30.0
+spot_attenuation = 1.0
+shadow_enabled = false
+
+[node name="Rim" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 2.2, -20)
+light_color = Color(0.55, 0.75, 1, 1)
+light_energy = 3.0
+omni_range = 8.0
+shadow_enabled = false
+
+[node name="Fleet" type="Entity3D" parent="."]
+
+[node name="Car00" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = true
+metadata/power = 9425.0
+metadata/label = "Toyota Altezza"
+metadata/caps = "TOYOTA ALTEZZA"
+metadata/title = "TOYOTA ALTEZZA"
+metadata/sub = "FREE ROAM"
+metadata/index = 0
+metadata/height = 1.38
+metadata/eye = 1.132
+metadata/rear = 2.4
+metadata/side = 0.73
+metadata/dust = 1.316
+metadata/lampx = 0.576
+metadata/lampz = 2.115
+metadata/tail = 0.759
+metadata/wide = 2.26
+metadata/frame = 4.3
+metadata/mid = 0.62
+
+[node name="Body" instance=ExtResource("e4") parent="Fleet/Car00"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car00/Body/vehicle_altezza"]
+surface_material_override/0 = SubResource("s3")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car00"]
+transform = Transform3D(0.926254, 0, 0, 0, 0.926254, 0, 0, 0, 0.926254, 0.774, 0.314, 1.441)
+
+[node name="Mesh" parent="Fleet/Car00/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s4")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car00"]
+transform = Transform3D(-0.926254, 0, 0, 0, 0.926254, 0, 0, 0, -0.926254, -0.774, 0.314, 1.441)
+
+[node name="Mesh" parent="Fleet/Car00/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s4")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car00"]
+transform = Transform3D(0.884507, 0, 0, 0, 0.884507, 0, 0, 0, 0.884507, 0.732, 0.314, -1.229)
+
+[node name="Mesh" parent="Fleet/Car00/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s4")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car00"]
+transform = Transform3D(-0.884507, 0, 0, 0, 0.884507, 0, 0, 0, -0.884507, -0.732, 0.314, -1.229)
+
+[node name="Mesh" parent="Fleet/Car00/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s4")
+
+[node name="Car01" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 11375.0
+metadata/label = "MPV"
+metadata/caps = "MPV"
+metadata/title = "MPV"
+metadata/sub = "FREE ROAM"
+metadata/index = 1
+metadata/height = 1.7
+metadata/eye = 1.394
+metadata/rear = 2.23
+metadata/side = 0.752
+metadata/dust = 1.221
+metadata/lampx = 0.594
+metadata/lampz = 1.962
+metadata/tail = 0.935
+metadata/wide = 2.29
+metadata/frame = 4.28
+metadata/mid = 0.77
+
+[node name="Body" instance=ExtResource("e7") parent="Fleet/Car01"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car01/Body/vehicle_mpv"]
+surface_material_override/0 = SubResource("s5")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car01"]
+transform = Transform3D(0.941003, 0, 0, 0, 0.941003, 0, 0, 0, 0.941003, 0.68, 0.319, 1.484)
+
+[node name="Mesh" parent="Fleet/Car01/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s6")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car01"]
+transform = Transform3D(-0.941003, 0, 0, 0, 0.941003, 0, 0, 0, -0.941003, -0.68, 0.319, 1.484)
+
+[node name="Mesh" parent="Fleet/Car01/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s6")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car01"]
+transform = Transform3D(0.898592, 0, 0, 0, 0.898592, 0, 0, 0, 0.898592, 0.68, 0.319, -1.209)
+
+[node name="Mesh" parent="Fleet/Car01/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s6")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car01"]
+transform = Transform3D(-0.898592, 0, 0, 0, 0.898592, 0, 0, 0, -0.898592, -0.68, 0.319, -1.209)
+
+[node name="Mesh" parent="Fleet/Car01/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s6")
+
+[node name="Car02" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 12675.0
+metadata/label = "SUV"
+metadata/caps = "SUV"
+metadata/title = "SUV"
+metadata/sub = "FREE ROAM"
+metadata/index = 2
+metadata/height = 1.83
+metadata/eye = 1.501
+metadata/rear = 2.445
+metadata/side = 0.752
+metadata/dust = 1.341
+metadata/lampx = 0.594
+metadata/lampz = 2.155
+metadata/tail = 1.007
+metadata/wide = 2.29
+metadata/frame = 4.79
+metadata/mid = 0.82
+
+[node name="Body" instance=ExtResource("e8") parent="Fleet/Car02"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car02/Body/vehicle_suv"]
+surface_material_override/0 = SubResource("s7")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car02"]
+transform = Transform3D(1.0236, 0, 0, 0, 1.0236, 0, 0, 0, 1.0236, 0.742, 0.347, 1.478)
+
+[node name="Mesh" parent="Fleet/Car02/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s8")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car02"]
+transform = Transform3D(-1.0236, 0, 0, 0, 1.0236, 0, 0, 0, -1.0236, -0.742, 0.347, 1.478)
+
+[node name="Mesh" parent="Fleet/Car02/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s8")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car02"]
+transform = Transform3D(0.977465, 0, 0, 0, 0.977465, 0, 0, 0, 0.977465, 0.742, 0.347, -1.226)
+
+[node name="Mesh" parent="Fleet/Car02/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s8")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car02"]
+transform = Transform3D(-0.977465, 0, 0, 0, 0.977465, 0, 0, 0, -0.977465, -0.742, 0.347, -1.226)
+
+[node name="Mesh" parent="Fleet/Car02/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s8")
+
+[node name="Car03" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 16100.0
+metadata/label = "Delivery Truck"
+metadata/caps = "DELIVERY TRUCK"
+metadata/title = "DELIVERY TRUCK"
+metadata/sub = "FREE ROAM"
+metadata/index = 3
+metadata/height = 3.62
+metadata/eye = 2.968
+metadata/rear = 3.65
+metadata/side = 0.935
+metadata/dust = 2.016
+metadata/lampx = 0.738
+metadata/lampz = 3.24
+metadata/tail = 1.991
+metadata/wide = 2.53
+metadata/frame = 8.57
+metadata/mid = 1.0
+
+[node name="Body" instance=ExtResource("e9") parent="Fleet/Car03"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car03/Body/vehicle_delivery"]
+surface_material_override/0 = SubResource("s9")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car03"]
+transform = Transform3D(1.29204, 0, 0, 0, 1.29204, 0, 0, 0, 1.29204, 0.915, 0.438, 2.38)
+
+[node name="Mesh" parent="Fleet/Car03/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s10")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car03"]
+transform = Transform3D(-1.29204, 0, 0, 0, 1.29204, 0, 0, 0, -1.29204, -0.915, 0.438, 2.38)
+
+[node name="Mesh" parent="Fleet/Car03/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s10")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car03"]
+transform = Transform3D(1.2338, 0, 0, 0, 1.2338, 0, 0, 0, 1.2338, 0.977, 0.438, -1.82)
+
+[node name="Mesh" parent="Fleet/Car03/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s10")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car03"]
+transform = Transform3D(-1.2338, 0, 0, 0, 1.2338, 0, 0, 0, -1.2338, -0.977, 0.438, -1.82)
+
+[node name="Mesh" parent="Fleet/Car03/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s10")
+
+[node name="Car04" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 9880.0
+metadata/label = "Lamborghini Centenario"
+metadata/caps = "LAMBORGHINI CENTENARIO"
+metadata/title = "LAMBORGHINI CENTENARIO"
+metadata/sub = "FREE ROAM"
+metadata/index = 4
+metadata/height = 1.16
+metadata/eye = 0.951
+metadata/rear = 2.54
+metadata/side = 0.836
+metadata/dust = 1.394
+metadata/lampx = 0.66
+metadata/lampz = 2.241
+metadata/tail = 0.638
+metadata/wide = 2.4
+metadata/frame = 4.48
+metadata/mid = 0.52
+
+[node name="Body" instance=ExtResource("e10") parent="Fleet/Car04"]
+
+[node name="Wheel 01" instance=ExtResource("e11") parent="Fleet/Car04"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.864, 0.355, 1.227)
+
+[node name="Wheel 0-1" instance=ExtResource("e12") parent="Fleet/Car04"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.864, 0.355, 1.227)
+
+[node name="Wheel 11" instance=ExtResource("e13") parent="Fleet/Car04"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 0.377, -1.466)
+
+[node name="Wheel 1-1" instance=ExtResource("e14") parent="Fleet/Car04"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 0.377, -1.466)
+
+[node name="Car05" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 10237.5
+metadata/label = "Aventador SVJ Katana"
+metadata/caps = "AVENTADOR SVJ KATANA"
+metadata/title = "AVENTADOR SVJ"
+metadata/sub = "KATANA"
+metadata/index = 5
+metadata/height = 1.01
+metadata/eye = 0.828
+metadata/rear = 2.425
+metadata/side = 0.813
+metadata/dust = 1.33
+metadata/lampx = 0.642
+metadata/lampz = 2.138
+metadata/tail = 0.556
+metadata/wide = 2.37
+metadata/frame = 4.28
+metadata/mid = 0.5
+
+[node name="Body" instance=ExtResource("e15") parent="Fleet/Car05"]
+
+[node name="Wheel 01" instance=ExtResource("e16") parent="Fleet/Car05"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.858, 0.295, 1.213)
+
+[node name="Wheel 0-1" instance=ExtResource("e17") parent="Fleet/Car05"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.858, 0.295, 1.213)
+
+[node name="Wheel 11" instance=ExtResource("e18") parent="Fleet/Car05"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.88, 0.316, -1.358)
+
+[node name="Wheel 1-1" instance=ExtResource("e19") parent="Fleet/Car05"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 0.316, -1.358)
+
+[node name="Car06" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 12675.0
+metadata/label = "BMW M8 Competition"
+metadata/caps = "BMW M8 COMPETITION"
+metadata/title = "BMW M8"
+metadata/sub = "COMPETITION"
+metadata/index = 6
+metadata/height = 1.278
+metadata/eye = 1.048
+metadata/rear = 2.55
+metadata/side = 0.821
+metadata/dust = 1.4
+metadata/lampx = 0.648
+metadata/lampz = 2.25
+metadata/tail = 0.703
+metadata/wide = 2.38
+metadata/frame = 4.5
+metadata/mid = 0.58
+
+[node name="Body" instance=ExtResource("e20") parent="Fleet/Car06"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car06/Body/vehicle_m8"]
+surface_material_override/0 = SubResource("s11")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car06"]
+transform = Transform3D(0.976401, 0, 0, 0, 0.976401, 0, 0, 0, 0.976401, 0.891, 0.331, 1.4866)
+
+[node name="Mesh" parent="Fleet/Car06/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s12")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car06"]
+transform = Transform3D(-0.976401, 0, 0, 0, 0.976401, 0, 0, 0, -0.976401, -0.891, 0.331, 1.4866)
+
+[node name="Mesh" parent="Fleet/Car06/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s12")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car06"]
+transform = Transform3D(0.935211, 0, 0, 0, 0.935211, 0, 0, 0, 0.935211, 0.906, 0.332, -1.3348)
+
+[node name="Mesh" parent="Fleet/Car06/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s12")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car06"]
+transform = Transform3D(-0.935211, 0, 0, 0, 0.935211, 0, 0, 0, -0.935211, -0.906, 0.332, -1.3348)
+
+[node name="Mesh" parent="Fleet/Car06/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s12")
+
+[node name="Car07" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 10660.0
+metadata/label = "Porsche 911 Turbo S"
+metadata/caps = "PORSCHE 911 TURBO S"
+metadata/title = "PORSCHE 911"
+metadata/sub = "TURBO S"
+metadata/index = 7
+metadata/height = 1.306
+metadata/eye = 1.071
+metadata/rear = 2.33
+metadata/side = 0.775
+metadata/dust = 1.277
+metadata/lampx = 0.612
+metadata/lampz = 2.052
+metadata/tail = 0.718
+metadata/wide = 2.32
+metadata/frame = 4.11
+metadata/mid = 0.59
+
+[node name="Body" instance=ExtResource("e21") parent="Fleet/Car07"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car07/Body/vehicle_turbo"]
+surface_material_override/0 = SubResource("s13")
+
+[node name="Cabin" instance=ExtResource("e22") parent="Fleet/Car07"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car07/Cabin/porsche_cabin"]
+surface_material_override/0 = SubResource("s13")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car07"]
+transform = Transform3D(1.00295, 0, 0, 0, 1.00295, 0, 0, 0, 1.00295, 0.795, 0.34, 1.26)
+
+[node name="Mesh" parent="Fleet/Car07/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s14")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car07"]
+transform = Transform3D(-1.00295, 0, 0, 0, 1.00295, 0, 0, 0, -1.00295, -0.795, 0.34, 1.26)
+
+[node name="Mesh" parent="Fleet/Car07/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s14")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car07"]
+transform = Transform3D(1.01127, 0, 0, 0, 1.01127, 0, 0, 0, 1.01127, 0.806, 0.359, -1.19)
+
+[node name="Mesh" parent="Fleet/Car07/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s14")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car07"]
+transform = Transform3D(-1.01127, 0, 0, 0, 1.01127, 0, 0, 0, -1.01127, -0.806, 0.359, -1.19)
+
+[node name="Mesh" parent="Fleet/Car07/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s14")
+
+[node name="Car08" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 14040.0
+metadata/label = "Cadillac Escalade"
+metadata/caps = "CADILLAC ESCALADE"
+metadata/title = "CADILLAC ESCALADE"
+metadata/sub = "FREE ROAM"
+metadata/index = 8
+metadata/height = 1.974
+metadata/eye = 1.619
+metadata/rear = 2.745
+metadata/side = 0.904
+metadata/dust = 1.509
+metadata/lampx = 0.714
+metadata/lampz = 2.425
+metadata/tail = 1.086
+metadata/wide = 2.49
+metadata/frame = 5.46
+metadata/mid = 0.89
+
+[node name="Body" instance=ExtResource("e23") parent="Fleet/Car08"]
+
+[node name="Wheel 01" instance=ExtResource("e24") parent="Fleet/Car08"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.872, 0.419, 1.702)
+
+[node name="Wheel 0-1" instance=ExtResource("e25") parent="Fleet/Car08"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.872, 0.419, 1.702)
+
+[node name="Wheel 11" instance=ExtResource("e26") parent="Fleet/Car08"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.872, 0.419, -1.365)
+
+[node name="Wheel 1-1" instance=ExtResource("e27") parent="Fleet/Car08"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.872, 0.419, -1.365)
+
+[node name="Car09" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 8157.5
+metadata/label = "Ferrari LaFerrari"
+metadata/caps = "FERRARI LAFERRARI"
+metadata/title = "FERRARI LAFERRARI"
+metadata/sub = "FREE ROAM"
+metadata/index = 9
+metadata/height = 1.128
+metadata/eye = 0.925
+metadata/rear = 2.42
+metadata/side = 0.804
+metadata/dust = 1.327
+metadata/lampx = 0.635
+metadata/lampz = 2.133
+metadata/tail = 0.62
+metadata/wide = 2.357
+metadata/frame = 4.27
+metadata/mid = 0.51
+
+[node name="Body" instance=ExtResource("e28") parent="Fleet/Car09"]
+
+[node name="Wheel 01" instance=ExtResource("e29") parent="Fleet/Car09"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0.322, 1.162)
+
+[node name="Wheel 0-1" instance=ExtResource("e30") parent="Fleet/Car09"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 0.322, 1.162)
+
+[node name="Wheel 11" instance=ExtResource("e31") parent="Fleet/Car09"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.839, 0.357, -1.493)
+
+[node name="Wheel 1-1" instance=ExtResource("e32") parent="Fleet/Car09"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.839, 0.357, -1.493)
+
+[node name="Car10" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 9750.0
+metadata/label = "Toyota Supra"
+metadata/caps = "TOYOTA SUPRA"
+metadata/title = "TOYOTA SUPRA"
+metadata/sub = "FREE ROAM"
+metadata/index = 10
+metadata/height = 1.31
+metadata/eye = 1.074
+metadata/rear = 2.345
+metadata/side = 0.775
+metadata/dust = 1.285
+metadata/lampx = 0.612
+metadata/lampz = 2.066
+metadata/tail = 0.721
+metadata/wide = 2.32
+metadata/frame = 4.14
+metadata/mid = 0.59
+
+[node name="Body" instance=ExtResource("e33") parent="Fleet/Car10"]
+
+[node name="Wheel 0-1" instance=ExtResource("e34") parent="Fleet/Car10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.779, 0.345, 1.34)
+
+[node name="Wheel 01" instance=ExtResource("e35") parent="Fleet/Car10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.779, 0.345, 1.34)
+
+[node name="Wheel 1-1" instance=ExtResource("e36") parent="Fleet/Car10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.779, 0.345, -1.269)
+
+[node name="Wheel 11" instance=ExtResource("e37") parent="Fleet/Car10"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.779, 0.345, -1.269)
+
+[node name="Car11" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 7280.0
+metadata/label = "BMW M3 GTR"
+metadata/caps = "BMW M3 GTR"
+metadata/title = "BMW M3"
+metadata/sub = "GTR"
+metadata/index = 11
+metadata/height = 1.383
+metadata/eye = 1.134
+metadata/rear = 2.4
+metadata/side = 0.718
+metadata/dust = 1.316
+metadata/lampx = 0.567
+metadata/lampz = 2.115
+metadata/tail = 0.761
+metadata/wide = 2.245
+metadata/frame = 4.3
+metadata/mid = 0.62
+
+[node name="Body" instance=ExtResource("e38") parent="Fleet/Car11"]
+
+[node name="Wheel 0-1" instance=ExtResource("e39") parent="Fleet/Car11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.802, 0.36, 1.481)
+
+[node name="Wheel 01" instance=ExtResource("e40") parent="Fleet/Car11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.802, 0.36, 1.481)
+
+[node name="Wheel 1-1" instance=ExtResource("e41") parent="Fleet/Car11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.36, -1.329)
+
+[node name="Wheel 11" instance=ExtResource("e42") parent="Fleet/Car11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.36, -1.329)
+
+[node name="Car12" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 10140.0
+metadata/label = "Nissan Skyline R34"
+metadata/caps = "NISSAN SKYLINE R34"
+metadata/title = "NISSAN SKYLINE"
+metadata/sub = "R34"
+metadata/index = 12
+metadata/height = 1.383
+metadata/eye = 1.134
+metadata/rear = 2.375
+metadata/side = 0.732
+metadata/dust = 1.302
+metadata/lampx = 0.578
+metadata/lampz = 2.093
+metadata/tail = 0.761
+metadata/wide = 2.263
+metadata/frame = 4.26
+metadata/mid = 0.62
+
+[node name="Body" instance=ExtResource("e43") parent="Fleet/Car12"]
+
+[node name="Wheel 0-1" instance=ExtResource("e44") parent="Fleet/Car12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.771, 0.347, 1.365)
+
+[node name="Wheel 01" instance=ExtResource("e45") parent="Fleet/Car12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.771, 0.347, 1.365)
+
+[node name="Wheel 1-1" instance=ExtResource("e46") parent="Fleet/Car12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.764, 0.347, -1.346)
+
+[node name="Wheel 11" instance=ExtResource("e47") parent="Fleet/Car12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.764, 0.347, -1.346)
+
+[node name="Car13" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 7150.0
+metadata/label = "Mazda Furai"
+metadata/caps = "MAZDA FURAI"
+metadata/title = "MAZDA FURAI"
+metadata/sub = "FREE ROAM"
+metadata/index = 13
+metadata/height = 1.122
+metadata/eye = 0.92
+metadata/rear = 2.455
+metadata/side = 0.774
+metadata/dust = 1.347
+metadata/lampx = 0.611
+metadata/lampz = 2.164
+metadata/tail = 0.617
+metadata/wide = 2.319
+metadata/frame = 4.33
+metadata/mid = 0.5
+
+[node name="Body" instance=ExtResource("e48") parent="Fleet/Car13"]
+
+[node name="Wheel 0-1" instance=ExtResource("e49") parent="Fleet/Car13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.865, 0.343, 1.411)
+
+[node name="Wheel 01" instance=ExtResource("e50") parent="Fleet/Car13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.865, 0.343, 1.411)
+
+[node name="Wheel 1-1" instance=ExtResource("e51") parent="Fleet/Car13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.871, 0.349, -1.486)
+
+[node name="Wheel 11" instance=ExtResource("e52") parent="Fleet/Car13"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.871, 0.349, -1.486)
+
+[node name="Car14" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 9685.0
+metadata/label = "Lamborghini Veneno"
+metadata/caps = "LAMBORGHINI VENENO"
+metadata/title = "LAMBORGHINI VENENO"
+metadata/sub = "FREE ROAM"
+metadata/index = 14
+metadata/height = 1.207
+metadata/eye = 0.99
+metadata/rear = 2.52
+metadata/side = 0.92
+metadata/dust = 1.383
+metadata/lampx = 0.726
+metadata/lampz = 2.223
+metadata/tail = 0.664
+metadata/wide = 2.51
+metadata/frame = 4.45
+metadata/mid = 0.54
+
+[node name="Body" instance=ExtResource("e53") parent="Fleet/Car14"]
+
+[node name="Wheel 0-1" instance=ExtResource("e54") parent="Fleet/Car14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.924, 0.321, 1.224)
+
+[node name="Wheel 01" instance=ExtResource("e55") parent="Fleet/Car14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.924, 0.321, 1.224)
+
+[node name="Wheel 1-1" instance=ExtResource("e56") parent="Fleet/Car14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.912, 0.351, -1.396)
+
+[node name="Wheel 11" instance=ExtResource("e57") parent="Fleet/Car14"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.912, 0.351, -1.396)
+
+[node name="Car15" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 5000.0
+metadata/label = "Zhiguli I"
+metadata/caps = "ZHIGULI I"
+metadata/title = "ZHIGULI I"
+metadata/sub = "FREE ROAM"
+metadata/index = 15
+metadata/height = 1.43
+metadata/eye = 1.173
+metadata/rear = 2.115
+metadata/side = 0.688
+metadata/dust = 1.156
+metadata/lampx = 0.543
+metadata/lampz = 1.859
+metadata/tail = 0.786
+metadata/wide = 2.205
+metadata/frame = 3.83
+metadata/mid = 0.64
+
+[node name="Body" instance=ExtResource("e59") parent="Fleet/Car15"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car15/Body/vehicle_zhiguli"]
+surface_material_override/0 = SubResource("s15")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car15"]
+transform = Transform3D(0.896755, 0, 0, 0, 0.896755, 0, 0, 0, 0.896755, 0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car15/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s16")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car15"]
+transform = Transform3D(-0.896755, 0, 0, 0, 0.896755, 0, 0, 0, -0.896755, -0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car15/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s16")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car15"]
+transform = Transform3D(0.856338, 0, 0, 0, 0.856338, 0, 0, 0, 0.856338, 0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car15/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s16")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car15"]
+transform = Transform3D(-0.856338, 0, 0, 0, 0.856338, 0, 0, 0, -0.856338, -0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car15/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s16")
+
+[node name="Car16" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 5000.0
+metadata/label = "Zhiguli II"
+metadata/caps = "ZHIGULI II"
+metadata/title = "ZHIGULI II"
+metadata/sub = "FREE ROAM"
+metadata/index = 16
+metadata/height = 1.43
+metadata/eye = 1.173
+metadata/rear = 2.24
+metadata/side = 0.688
+metadata/dust = 1.226
+metadata/lampx = 0.543
+metadata/lampz = 1.971
+metadata/tail = 0.786
+metadata/wide = 2.205
+metadata/frame = 4.06
+metadata/mid = 0.64
+
+[node name="Body" instance=ExtResource("e61") parent="Fleet/Car16"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car16/Body/vehicle_zhiguli_blue"]
+surface_material_override/0 = SubResource("s17")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car16"]
+transform = Transform3D(0.896755, 0, 0, 0, 0.896755, 0, 0, 0, 0.896755, 0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car16/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s18")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car16"]
+transform = Transform3D(-0.896755, 0, 0, 0, 0.896755, 0, 0, 0, -0.896755, -0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car16/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s18")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car16"]
+transform = Transform3D(0.856338, 0, 0, 0, 0.856338, 0, 0, 0, 0.856338, 0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car16/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s18")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car16"]
+transform = Transform3D(-0.856338, 0, 0, 0, 0.856338, 0, 0, 0, -0.856338, -0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car16/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s18")
+
+[node name="Car17" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 5000.0
+metadata/label = "Zhiguli III"
+metadata/caps = "ZHIGULI III"
+metadata/title = "ZHIGULI III"
+metadata/sub = "FREE ROAM"
+metadata/index = 17
+metadata/height = 1.43
+metadata/eye = 1.173
+metadata/rear = 2.17
+metadata/side = 0.688
+metadata/dust = 1.187
+metadata/lampx = 0.543
+metadata/lampz = 1.908
+metadata/tail = 0.786
+metadata/wide = 2.205
+metadata/frame = 3.93
+metadata/mid = 0.64
+
+[node name="Body" instance=ExtResource("e63") parent="Fleet/Car17"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car17/Body/vehicle_zhiguli_green"]
+surface_material_override/0 = SubResource("s19")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car17"]
+transform = Transform3D(0.896755, 0, 0, 0, 0.896755, 0, 0, 0, 0.896755, 0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car17/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s20")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car17"]
+transform = Transform3D(-0.896755, 0, 0, 0, 0.896755, 0, 0, 0, -0.896755, -0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car17/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s20")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car17"]
+transform = Transform3D(0.856338, 0, 0, 0, 0.856338, 0, 0, 0, 0.856338, 0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car17/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s20")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car17"]
+transform = Transform3D(-0.856338, 0, 0, 0, 0.856338, 0, 0, 0, -0.856338, -0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car17/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s20")
+
+[node name="Car18" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 5000.0
+metadata/label = "Zhiguli IV"
+metadata/caps = "ZHIGULI IV"
+metadata/title = "ZHIGULI IV"
+metadata/sub = "FREE ROAM"
+metadata/index = 18
+metadata/height = 1.43
+metadata/eye = 1.173
+metadata/rear = 2.17
+metadata/side = 0.688
+metadata/dust = 1.187
+metadata/lampx = 0.543
+metadata/lampz = 1.908
+metadata/tail = 0.786
+metadata/wide = 2.205
+metadata/frame = 3.93
+metadata/mid = 0.64
+
+[node name="Body" instance=ExtResource("e65") parent="Fleet/Car18"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car18/Body/vehicle_zhiguli_red"]
+surface_material_override/0 = SubResource("s21")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car18"]
+transform = Transform3D(0.896755, 0, 0, 0, 0.896755, 0, 0, 0, 0.896755, 0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car18/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s22")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car18"]
+transform = Transform3D(-0.896755, 0, 0, 0, 0.896755, 0, 0, 0, -0.896755, -0.704, 0.304, 1.399)
+
+[node name="Mesh" parent="Fleet/Car18/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s22")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car18"]
+transform = Transform3D(0.856338, 0, 0, 0, 0.856338, 0, 0, 0, 0.856338, 0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car18/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s22")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car18"]
+transform = Transform3D(-0.856338, 0, 0, 0, 0.856338, 0, 0, 0, -0.856338, -0.704, 0.304, -1.072)
+
+[node name="Mesh" parent="Fleet/Car18/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s22")
+
+[node name="Car19" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 10725.0
+metadata/label = "Ford Mustang GT-R"
+metadata/caps = "FORD MUSTANG GT-R"
+metadata/title = "FORD MUSTANG"
+metadata/sub = "GT-R"
+metadata/index = 19
+metadata/height = 1.31
+metadata/eye = 1.074
+metadata/rear = 2.445
+metadata/side = 0.798
+metadata/dust = 1.341
+metadata/lampx = 0.63
+metadata/lampz = 2.155
+metadata/tail = 0.721
+metadata/wide = 2.35
+metadata/frame = 4.32
+metadata/mid = 0.59
+
+[node name="Body" instance=ExtResource("e66") parent="Fleet/Car19"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Mesh" parent="Fleet/Car19/Body/vehicle_mustang"]
+surface_material_override/0 = SubResource("s23")
+
+[node name="Wheel 01" instance=ExtResource("e5") parent="Fleet/Car19"]
+transform = Transform3D(0.938053, 0, 0, 0, 0.938053, 0, 0, 0, 0.938053, 0.891, 0.318, 1.43642)
+
+[node name="Mesh" parent="Fleet/Car19/Wheel 01/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s24")
+
+[node name="Wheel 0-1" instance=ExtResource("e5") parent="Fleet/Car19"]
+transform = Transform3D(-0.938053, 0, 0, 0, 0.938053, 0, 0, 0, -0.938053, -0.891, 0.318, 1.43642)
+
+[node name="Mesh" parent="Fleet/Car19/Wheel 0-1/porsche_wheel_front"]
+surface_material_override/0 = SubResource("s24")
+
+[node name="Wheel 11" instance=ExtResource("e6") parent="Fleet/Car19"]
+transform = Transform3D(0.892958, 0, 0, 0, 0.892958, 0, 0, 0, 0.892958, 0.919, 0.317, -1.28396)
+
+[node name="Mesh" parent="Fleet/Car19/Wheel 11/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s24")
+
+[node name="Wheel 1-1" instance=ExtResource("e6") parent="Fleet/Car19"]
+transform = Transform3D(-0.892958, 0, 0, 0, 0.892958, 0, 0, 0, -0.892958, -0.919, 0.317, -1.28396)
+
+[node name="Mesh" parent="Fleet/Car19/Wheel 1-1/porsche_wheel_rear"]
+surface_material_override/0 = SubResource("s24")
+
+[node name="Car20" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 8125.0
+metadata/label = "McLaren"
+metadata/caps = "MCLAREN"
+metadata/title = "MCLAREN"
+metadata/sub = "FREE ROAM"
+metadata/index = 20
+metadata/height = 1.25
+metadata/eye = 1.025
+metadata/rear = 2.5
+metadata/side = 0.794
+metadata/dust = 1.372
+metadata/lampx = 0.627
+metadata/lampz = 2.205
+metadata/tail = 0.688
+metadata/wide = 2.345
+metadata/frame = 4.41
+metadata/mid = 0.56
+
+[node name="Body" instance=ExtResource("e67") parent="Fleet/Car20"]
+
+[node name="Wheel 01" instance=ExtResource("e68") parent="Fleet/Car20"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.854, 0.348, 1.342)
+
+[node name="Wheel 0-1" instance=ExtResource("e69") parent="Fleet/Car20"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.854, 0.348, 1.342)
+
+[node name="Wheel 11" instance=ExtResource("e70") parent="Fleet/Car20"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.843, 0.353, -1.342)
+
+[node name="Wheel 1-1" instance=ExtResource("e71") parent="Fleet/Car20"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.843, 0.353, -1.342)
+
+[node name="Car21" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 8060.0
+metadata/label = "Velora"
+metadata/caps = "VELORA"
+metadata/title = "VELORA"
+metadata/sub = "FREE ROAM"
+metadata/index = 21
+metadata/height = 1.237
+metadata/eye = 1.014
+metadata/rear = 2.35
+metadata/side = 0.863
+metadata/dust = 1.288
+metadata/lampx = 0.681
+metadata/lampz = 2.07
+metadata/tail = 0.68
+metadata/wide = 2.435
+metadata/frame = 4.14
+metadata/mid = 0.56
+
+[node name="Body" instance=ExtResource("e72") parent="Fleet/Car21"]
+
+[node name="Wheel 01" instance=ExtResource("e73") parent="Fleet/Car21"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.927, 0.325, 1.33)
+
+[node name="Wheel 0-1" instance=ExtResource("e74") parent="Fleet/Car21"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.927, 0.325, 1.33)
+
+[node name="Wheel 11" instance=ExtResource("e75") parent="Fleet/Car21"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.922, 0.376, -1.33)
+
+[node name="Wheel 1-1" instance=ExtResource("e76") parent="Fleet/Car21"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.922, 0.376, -1.33)
+
+[node name="Car22" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 9230.0
+metadata/label = "Raijin"
+metadata/caps = "RAIJIN"
+metadata/title = "RAIJIN"
+metadata/sub = "FREE ROAM"
+metadata/index = 22
+metadata/height = 1.476
+metadata/eye = 1.21
+metadata/rear = 2.68
+metadata/side = 0.868
+metadata/dust = 1.473
+metadata/lampx = 0.685
+metadata/lampz = 2.367
+metadata/tail = 0.812
+metadata/wide = 2.442
+metadata/frame = 4.89
+metadata/mid = 0.66
+
+[node name="Body" instance=ExtResource("e77") parent="Fleet/Car22"]
+
+[node name="Wheel 01" instance=ExtResource("e78") parent="Fleet/Car22"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.876, 0.3745, 1.48)
+
+[node name="Wheel 0-1" instance=ExtResource("e79") parent="Fleet/Car22"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.876, 0.3745, 1.48)
+
+[node name="Wheel 11" instance=ExtResource("e80") parent="Fleet/Car22"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.893, 0.3745, -1.48)
+
+[node name="Wheel 1-1" instance=ExtResource("e81") parent="Fleet/Car22"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.893, 0.3745, -1.48)
+
+[node name="Car23" type="Entity3D" parent="Fleet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+visible = false
+metadata/power = 9035.0
+metadata/label = "Tachyon"
+metadata/caps = "TACHYON"
+metadata/title = "TACHYON"
+metadata/sub = "FREE ROAM"
+metadata/index = 23
+metadata/height = 1.09
+metadata/eye = 0.894
+metadata/rear = 2.13
+metadata/side = 0.917
+metadata/dust = 1.165
+metadata/lampx = 0.724
+metadata/lampz = 1.872
+metadata/tail = 0.6
+metadata/wide = 2.507
+metadata/frame = 3.74
+metadata/mid = 0.5
+
+[node name="Body" instance=ExtResource("e82") parent="Fleet/Car23"]
+
+[node name="Wheel 01" instance=ExtResource("e83") parent="Fleet/Car23"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.972, 0.3215, 1.197)
+
+[node name="Wheel 0-1" instance=ExtResource("e84") parent="Fleet/Car23"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.972, 0.3215, 1.197)
+
+[node name="Wheel 11" instance=ExtResource("e85") parent="Fleet/Car23"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.039, 0.326, -1.197)
+
+[node name="Wheel 1-1" instance=ExtResource("e86") parent="Fleet/Car23"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.039, 0.326, -1.197)
+
+[node name="Fx" type="Entity3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+
+[node name="Tail" type="OmniLight3D" parent="Fx"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -2.45)
+light_color = Color(1, 0.05, 0.03, 1)
+light_energy = 0.35
+omni_range = 3.0
+shadow_enabled = false
+
+[node name="Left lamp" type="SpotLight3D" parent="Fx"]
+transform = Transform3D(-0.999964, 0.000395, -0.008465, 0, 0.998916, 0.046558, 0.008474, 0.046556, -0.99888, -0.65, 0.7, 2.2)
+light_color = Color(1, 0.95, 0.85, 1)
+light_energy = 3.0
+spot_range = 30.0
+spot_angle = 26.0
+spot_attenuation = 1.4
+
+[node name="Right lamp" type="SpotLight3D" parent="Fx"]
+transform = Transform3D(-0.999964, -0.000395, 0.008465, 0, 0.998916, 0.046558, -0.008474, 0.046556, -0.99888, 0.65, 0.7, 2.2)
+light_color = Color(1, 0.95, 0.85, 1)
+light_energy = 3.0
+spot_range = 30.0
+spot_angle = 26.0
+spot_attenuation = 1.4
+
+[node name="Sound" type="Entity" parent="."]
+
+[node name="Ambience" type="AudioStreamPlayer" parent="Sound"]
+stream = ExtResource("e87")
+volume_db = -38.0
+autoplay = true
+
+[node name="Music" type="AudioStreamPlayer" parent="Sound"]
+stream = ExtResource("e88")
+volume_db = -8.0
+autoplay = true
+
+[node name="Rig" type="Entity3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -16)
+
+[node name="Pitch" type="Entity3D" parent="Rig"]
+
+[node name="Camera" type="Camera3D" parent="Rig/Pitch"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.5)
+fov = 50.0
+near = 0.05
+far = 200.0
+current = true
+
+[node name="Screen" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="Where" type="PanelContainer" parent="Screen"]
+theme_override_styles/panel = SubResource("s25")
+mouse_filter = 2
+material = SubResource("s27")
+anchor_left = 0.026
+anchor_top = 0.038
+offset_right = 173
+
+[node name="Text" type="Label" parent="Screen/Where"]
+text = "Apex Garage"
+theme_override_fonts/font = SubResource("s28")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+use_parent_material = true
+
+[node name="Car" type="PanelContainer" parent="Screen"]
+theme_override_styles/panel = SubResource("s29")
+mouse_filter = 2
+material = SubResource("s31")
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.038
+offset_left = -194
+offset_right = 194
+grow_horizontal = 2
+
+[node name="Text" type="Label" parent="Screen/Car"]
+text = "Toyota Altezza"
+theme_override_fonts/font = SubResource("s32")
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.035, 0.035, 0.045, 1)
+mouse_filter = 2
+use_parent_material = true
+
+[node name="Prev" type="PanelContainer" parent="Screen"]
+theme_override_styles/panel = SubResource("s33")
+mouse_filter = 2
+material = SubResource("s35")
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.038
+offset_left = -540
+offset_right = -216
+grow_horizontal = 2
+
+[node name="Text" type="Label" parent="Screen/Prev"]
+text = ""
+theme_override_fonts/font = SubResource("s36")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+use_parent_material = true
+
+[node name="Next" type="PanelContainer" parent="Screen"]
+theme_override_styles/panel = SubResource("s37")
+mouse_filter = 2
+material = SubResource("s39")
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.038
+offset_left = 216
+offset_right = 540
+grow_horizontal = 2
+
+[node name="Text" type="Label" parent="Screen/Next"]
+text = ""
+theme_override_fonts/font = SubResource("s40")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+use_parent_material = true
+
+[node name="Count" type="PanelContainer" parent="Screen"]
+theme_override_styles/panel = SubResource("s41")
+mouse_filter = 2
+material = SubResource("s43")
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.038
+offset_top = 65
+offset_left = -76
+offset_right = 76
+grow_horizontal = 2
+
+[node name="Text" type="Label" parent="Screen/Count"]
+text = "01"
+theme_override_fonts/font = SubResource("s44")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+use_parent_material = true
+
+[node name="Hints" type="PanelContainer" parent="Screen"]
+theme_override_styles/panel = SubResource("s45")
+mouse_filter = 2
+material = SubResource("s47")
+anchor_left = 0.026
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -73
+offset_bottom = -26
+grow_vertical = 0
+
+[node name="Text" type="Label" parent="Screen/Hints"]
+text = "[A] [D] Vehicle     [Drag] Look around     [Wheel] Zoom     [Esc] Menu"
+theme_override_fonts/font = SubResource("s48")
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+use_parent_material = true
+
+[node name="Menu" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="Shade" type="TextureRect" parent="Menu"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource("s50")
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 2
+
+[node name="Floor" type="TextureRect" parent="Menu"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource("s52")
+expand_mode = 1
+stretch_mode = 0
+mouse_filter = 2
+
+[node name="Brand" type="Label" parent="Menu"]
+text = "APEX GARAGE   /   SHOWROOM"
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.52, 0.54, 0.58, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s53")
+material = SubResource("s55")
+anchor_left = 0.056
+anchor_top = 0.068
+offset_top = -4
+
+[node name="Panel" type="VBoxContainer" parent="Menu"]
+anchor_left = 0.056
+anchor_top = 0.506
+anchor_right = 0.056
+anchor_bottom = 0.506
+offset_right = 458
+offset_top = -238
+offset_bottom = 238
+grow_vertical = 2
+theme_override_constants/separation = 8
+
+[node name="Eyebrow" type="HBoxContainer" parent="Menu/Panel"]
+size_flags_horizontal = 0
+
+[node name="Tag" type="PanelContainer" parent="Menu/Panel/Eyebrow"]
+material = SubResource("s57")
+mouse_filter = 2
+theme_override_styles/panel = SubResource("s58")
+
+[node name="Words" type="Label" parent="Menu/Panel/Eyebrow/Tag"]
+text = "SHOWROOM  /  24 VEHICLES"
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.035, 0.035, 0.045, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s59")
+use_parent_material = true
+
+[node name="Title" type="Label" parent="Menu/Panel"]
+text = "APEX GARAGE"
+theme_override_font_sizes/font_size = 117
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s60")
+material = SubResource("s62")
+custom_minimum_size = Vector2(0, 112)
+vertical_alignment = 1
+
+[node name="Bar" type="ColorRect" parent="Menu/Panel"]
+custom_minimum_size = Vector2(194, 6)
+color = Color(1, 0.89, 0, 1)
+size_flags_horizontal = 0
+mouse_filter = 2
+
+[node name="Gap" type="Control" parent="Menu/Panel"]
+custom_minimum_size = Vector2(0, 13)
+
+[node name="Enter" type="Button" parent="Menu/Panel"]
+custom_minimum_size = Vector2(0, 73)
+text = "ENTER THE GARAGE"
+alignment = 0
+focus_mode = 0
+material = SubResource("s66")
+theme_override_fonts/font = SubResource("s67")
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_colors/font_hover_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_colors/font_pressed_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_styles/normal = SubResource("s63")
+theme_override_styles/hover = SubResource("s64")
+theme_override_styles/pressed = SubResource("s64")
+
+[node name="Key" type="Label" parent="Menu/Panel/Enter"]
+text = "ENTER"
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -78
+offset_top = -13
+offset_right = -19
+offset_bottom = 13
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+use_parent_material = true
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_styles/normal = SubResource("s68")
+
+[node name="Gap 2" type="Control" parent="Menu/Panel"]
+custom_minimum_size = Vector2(0, 9)
+
+[node name="Controls" type="Button" parent="Menu/Panel"]
+custom_minimum_size = Vector2(0, 58)
+text = "CONTROLS"
+alignment = 0
+focus_mode = 0
+material = SubResource("s72")
+theme_override_fonts/font = SubResource("s73")
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+theme_override_colors/font_hover_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_colors/font_pressed_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_styles/normal = SubResource("s69")
+theme_override_styles/hover = SubResource("s70")
+theme_override_styles/pressed = SubResource("s70")
+
+[node name="Quit" type="Button" parent="Menu/Panel"]
+custom_minimum_size = Vector2(0, 58)
+text = "QUIT"
+alignment = 0
+focus_mode = 0
+material = SubResource("s77")
+theme_override_fonts/font = SubResource("s78")
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+theme_override_colors/font_hover_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_colors/font_pressed_color = Color(0.035, 0.035, 0.045, 1)
+theme_override_styles/normal = SubResource("s74")
+theme_override_styles/hover = SubResource("s75")
+theme_override_styles/pressed = SubResource("s75")
+
+[node name="Controls" type="VBoxContainer" parent="Menu"]
+visible = false
+anchor_left = 0.056
+anchor_top = 0.13
+anchor_right = 0.056
+offset_right = 562
+theme_override_constants/separation = 0
+
+[node name="Back" type="Button" parent="Menu/Controls"]
+text = "<   BACK"
+alignment = 0
+focus_mode = 0
+flat = true
+custom_minimum_size = Vector2(0, 35)
+material = SubResource("s81")
+theme_override_fonts/font = SubResource("s82")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+theme_override_colors/font_hover_color = Color(1, 0.89, 0, 1)
+theme_override_styles/normal = SubResource("s79")
+theme_override_styles/hover = SubResource("s79")
+theme_override_styles/pressed = SubResource("s79")
+
+[node name="Eyebrow" type="Label" parent="Menu/Controls"]
+text = "APEX GARAGE"
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s83")
+material = SubResource("s85")
+
+[node name="Title" type="Label" parent="Menu/Controls"]
+text = "CONTROLS"
+theme_override_font_sizes/font_size = 60
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s86")
+material = SubResource("s88")
+custom_minimum_size = Vector2(0, 73)
+vertical_alignment = 1
+
+[node name="Gap" type="Control" parent="Menu/Controls"]
+custom_minimum_size = Vector2(0, 11)
+
+[node name="Key 0" type="HBoxContainer" parent="Menu/Controls"]
+theme_override_constants/separation = 22
+
+[node name="Keys" type="Label" parent="Menu/Controls/Key 0"]
+text = "A  D"
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s89")
+material = SubResource("s91")
+custom_minimum_size = Vector2(151, 37)
+vertical_alignment = 1
+
+[node name="Words" type="Label" parent="Menu/Controls/Key 0"]
+text = "Previous and next car"
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s92")
+material = SubResource("s94")
+vertical_alignment = 1
+
+[node name="Key 1" type="HBoxContainer" parent="Menu/Controls"]
+theme_override_constants/separation = 22
+
+[node name="Keys" type="Label" parent="Menu/Controls/Key 1"]
+text = "ARROWS"
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s95")
+material = SubResource("s97")
+custom_minimum_size = Vector2(151, 37)
+vertical_alignment = 1
+
+[node name="Words" type="Label" parent="Menu/Controls/Key 1"]
+text = "Previous and next car"
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s98")
+material = SubResource("s100")
+vertical_alignment = 1
+
+[node name="Key 2" type="HBoxContainer" parent="Menu/Controls"]
+theme_override_constants/separation = 22
+
+[node name="Keys" type="Label" parent="Menu/Controls/Key 2"]
+text = "DRAG"
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s101")
+material = SubResource("s103")
+custom_minimum_size = Vector2(151, 37)
+vertical_alignment = 1
+
+[node name="Words" type="Label" parent="Menu/Controls/Key 2"]
+text = "Look around the car"
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s104")
+material = SubResource("s106")
+vertical_alignment = 1
+
+[node name="Key 3" type="HBoxContainer" parent="Menu/Controls"]
+theme_override_constants/separation = 22
+
+[node name="Keys" type="Label" parent="Menu/Controls/Key 3"]
+text = "WHEEL"
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s107")
+material = SubResource("s109")
+custom_minimum_size = Vector2(151, 37)
+vertical_alignment = 1
+
+[node name="Words" type="Label" parent="Menu/Controls/Key 3"]
+text = "Zoom"
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s110")
+material = SubResource("s112")
+vertical_alignment = 1
+
+[node name="Key 4" type="HBoxContainer" parent="Menu/Controls"]
+theme_override_constants/separation = 22
+
+[node name="Keys" type="Label" parent="Menu/Controls/Key 4"]
+text = "Z  X"
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s113")
+material = SubResource("s115")
+custom_minimum_size = Vector2(151, 37)
+vertical_alignment = 1
+
+[node name="Words" type="Label" parent="Menu/Controls/Key 4"]
+text = "Zoom"
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s116")
+material = SubResource("s118")
+vertical_alignment = 1
+
+[node name="Key 5" type="HBoxContainer" parent="Menu/Controls"]
+theme_override_constants/separation = 22
+
+[node name="Keys" type="Label" parent="Menu/Controls/Key 5"]
+text = "ESC"
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s119")
+material = SubResource("s121")
+custom_minimum_size = Vector2(151, 37)
+vertical_alignment = 1
+
+[node name="Words" type="Label" parent="Menu/Controls/Key 5"]
+text = "Back to this menu"
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s122")
+material = SubResource("s124")
+vertical_alignment = 1
+
+[node name="Keys" type="Label" parent="Menu"]
+text = "ENTER  START      ESC  MENU"
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.52, 0.54, 0.58, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s125")
+material = SubResource("s127")
+anchor_left = 0.056
+anchor_top = 0.93
+offset_top = -4
+
+[node name="Car" type="Label" parent="Menu"]
+text = "TOYOTA ALTEZZA"
+theme_override_font_sizes/font_size = 52
+theme_override_colors/font_color = Color(0.97, 0.97, 0.97, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s128")
+material = SubResource("s130")
+anchor_left = 0.5
+anchor_top = 0.875
+anchor_right = 0.955
+anchor_bottom = 0.935
+grow_horizontal = 0
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Car bar" type="ColorRect" parent="Menu"]
+anchor_left = 0.82
+anchor_top = 0.94
+anchor_right = 0.955
+anchor_bottom = 0.94
+offset_bottom = 4
+color = Color(1, 0.89, 0, 1)
+mouse_filter = 2
+
+[node name="Place" type="Label" parent="Menu"]
+text = "UNDERGROUND GARAGE"
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.52, 0.54, 0.58, 1)
+mouse_filter = 2
+theme_override_fonts/font = SubResource("s131")
+material = SubResource("s133")
+anchor_left = 0.5
+anchor_top = 0.95
+anchor_right = 0.955
+horizontal_alignment = 2

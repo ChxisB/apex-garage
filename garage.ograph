@@ -1,0 +1,1982 @@
+[orb_resource type="GraphScript" format=3]
+
+[resource]
+functions = [{
+"frames": [],
+"name": "_start",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Panel/Enter"
+},
+"position": Vector2(300, 170)
+}, {
+"id": 3,
+"kind": "connect",
+"parameters": {
+&"signal": "pressed",
+&"method": "enter"
+},
+"position": Vector2(300, 0)
+}, {
+"id": 4,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Panel/Controls"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 5,
+"kind": "connect",
+"parameters": {
+&"signal": "pressed",
+&"method": "page_Controls"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 6,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Panel/Quit"
+},
+"position": Vector2(900, 170)
+}, {
+"id": 7,
+"kind": "connect",
+"parameters": {
+&"signal": "pressed",
+&"method": "leave"
+},
+"position": Vector2(900, 0)
+}, {
+"id": 8,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Controls/Back"
+},
+"position": Vector2(1200, 170)
+}, {
+"id": 9,
+"kind": "connect",
+"parameters": {
+&"signal": "pressed",
+&"method": "page_Panel"
+},
+"position": Vector2(1200, 0)
+}, {
+"id": 10,
+"kind": "call_function",
+"parameters": {
+&"function": "select",
+&"pins": 1,
+&"argument0": 0
+},
+"position": Vector2(1500, 0)
+}],
+"wires": [[2, 0, 3, 1], [4, 0, 5, 1], [6, 0, 7, 1], [8, 0, 9, 1], [1, 0, 3, 0], [3, 0, 5, 0], [5, 0, 7, 0], [7, 0, 9, 0], [9, 0, 10, 0]]
+}, {
+"frames": [],
+"name": "_frame",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {
+&"arguments": [{
+&"name": "delta",
+&"type": 3
+}]
+},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "call_function",
+"parameters": {
+&"function": "camera",
+&"pins": 1
+},
+"position": Vector2(300, 0)
+}, {
+"id": 3,
+"kind": "call_function",
+"parameters": {
+&"function": "keys"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 4,
+"kind": "call_function",
+"parameters": {
+&"function": "attract",
+&"pins": 1
+},
+"position": Vector2(900, 0)
+}],
+"wires": [[1, 1, 2, 2], [1, 1, 4, 2], [1, 0, 2, 0], [2, 0, 3, 0], [3, 0, 4, 0]]
+}, {
+"frames": [],
+"name": "select",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {
+&"arguments": [{
+&"name": "to",
+&"type": 2
+}]
+},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "query_utility",
+"parameters": {
+&"function": "posmod",
+&"argument_1": 24
+},
+"position": Vector2(600, 510)
+}, {
+"id": 3,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Fleet"
+},
+"position": Vector2(600, 340)
+}, {
+"id": 4,
+"kind": "query_method",
+"parameters": {
+&"class": "Entity",
+&"method": "get_child"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 5,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"b": -1
+},
+"position": Vector2(2700, 1190)
+}, {
+"id": 6,
+"kind": "query_utility",
+"parameters": {
+&"function": "posmod",
+&"argument_1": 24
+},
+"position": Vector2(2700, 1020)
+}, {
+"id": 7,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Fleet"
+},
+"position": Vector2(2700, 850)
+}, {
+"id": 8,
+"kind": "query_method",
+"parameters": {
+&"class": "Entity",
+&"method": "get_child"
+},
+"position": Vector2(2700, 680)
+}, {
+"id": 9,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "label"
+},
+"position": Vector2(2700, 510)
+}, {
+"id": 10,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"b": 1
+},
+"position": Vector2(3000, 1190)
+}, {
+"id": 11,
+"kind": "query_utility",
+"parameters": {
+&"function": "posmod",
+&"argument_1": 24
+},
+"position": Vector2(3000, 1020)
+}, {
+"id": 12,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Fleet"
+},
+"position": Vector2(3000, 850)
+}, {
+"id": 13,
+"kind": "query_method",
+"parameters": {
+&"class": "Entity",
+&"method": "get_child"
+},
+"position": Vector2(3000, 680)
+}, {
+"id": 14,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "label"
+},
+"position": Vector2(3000, 510)
+}, {
+"id": 15,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"b": 1
+},
+"position": Vector2(3300, 850)
+}, {
+"id": 16,
+"kind": "query_utility",
+"parameters": {
+&"function": "roundi"
+},
+"position": Vector2(3300, 680)
+}, {
+"id": 17,
+"kind": "query_utility",
+"parameters": {
+&"function": "str",
+&"pins": 1
+},
+"position": Vector2(3300, 510)
+}, {
+"id": 18,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"b": " / 24"
+},
+"position": Vector2(3300, 340)
+}, {
+"id": 19,
+"kind": "set",
+"parameters": {
+&"name": "index"
+},
+"position": Vector2(300, 0)
+}, {
+"id": 20,
+"kind": "set",
+"parameters": {
+&"name": "car"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 21,
+"kind": "call_function",
+"parameters": {
+&"function": "show_only"
+},
+"position": Vector2(900, 0)
+}, {
+"id": 22,
+"kind": "set",
+"parameters": {
+&"name": "drift",
+&"value": true
+},
+"position": Vector2(1200, 0)
+}, {
+"id": 23,
+"kind": "set",
+"parameters": {
+&"name": "swing",
+&"value": 0.0
+},
+"position": Vector2(1500, 0)
+}, {
+"id": 24,
+"kind": "set",
+"parameters": {
+&"name": "ticker",
+&"value": 0.0
+},
+"position": Vector2(1800, 0)
+}, {
+"id": 25,
+"kind": "call_function",
+"parameters": {
+&"function": "fx_rig"
+},
+"position": Vector2(2100, 0)
+}, {
+"id": 26,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "label"
+},
+"position": Vector2(2400, 340)
+}, {
+"id": 27,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Screen/Car/Text"
+},
+"position": Vector2(2400, 170)
+}, {
+"id": 28,
+"kind": "set_property",
+"parameters": {
+&"class": "Label",
+&"property": "text"
+},
+"position": Vector2(2400, 0)
+}, {
+"id": 29,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"a": "[A]  "
+},
+"position": Vector2(2700, 340)
+}, {
+"id": 30,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Screen/Prev/Text"
+},
+"position": Vector2(2700, 170)
+}, {
+"id": 31,
+"kind": "set_property",
+"parameters": {
+&"class": "Label",
+&"property": "text"
+},
+"position": Vector2(2700, 0)
+}, {
+"id": 32,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"b": "  [D]"
+},
+"position": Vector2(3000, 340)
+}, {
+"id": 33,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Screen/Next/Text"
+},
+"position": Vector2(3000, 170)
+}, {
+"id": 34,
+"kind": "set_property",
+"parameters": {
+&"class": "Label",
+&"property": "text"
+},
+"position": Vector2(3000, 0)
+}, {
+"id": 35,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Screen/Count/Text"
+},
+"position": Vector2(3300, 170)
+}, {
+"id": 36,
+"kind": "set_property",
+"parameters": {
+&"class": "Label",
+&"property": "text"
+},
+"position": Vector2(3300, 0)
+}, {
+"id": 37,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "caps"
+},
+"position": Vector2(3600, 340)
+}, {
+"id": 38,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Car"
+},
+"position": Vector2(3600, 170)
+}, {
+"id": 39,
+"kind": "set_property",
+"parameters": {
+&"class": "Label",
+&"property": "text"
+},
+"position": Vector2(3600, 0)
+}, {
+"id": 40,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"a": "UNDERGROUND GARAGE   /   "
+},
+"position": Vector2(3900, 340)
+}, {
+"id": 41,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Place"
+},
+"position": Vector2(3900, 170)
+}, {
+"id": 42,
+"kind": "set_property",
+"parameters": {
+&"class": "Label",
+&"property": "text"
+},
+"position": Vector2(3900, 0)
+}],
+"wires": [[1, 1, 2, 0], [3, 0, 4, 0], [2, 0, 4, 1], [2, 0, 5, 0], [5, 0, 6, 0], [7, 0, 8, 0], [6, 0, 8, 1], [8, 0, 9, 0], [2, 0, 10, 0], [10, 0, 11, 0], [12, 0, 13, 0], [11, 0, 13, 1], [13, 0, 14, 0], [2, 0, 15, 0], [15, 0, 16, 0], [16, 0, 17, 0], [17, 0, 18, 0], [2, 0, 19, 1], [4, 0, 20, 1], [4, 0, 26, 0], [27, 0, 28, 1], [26, 0, 28, 2], [9, 0, 29, 1], [30, 0, 31, 1], [29, 0, 31, 2], [14, 0, 32, 0], [33, 0, 34, 1], [32, 0, 34, 2], [35, 0, 36, 1], [18, 0, 36, 2], [4, 0, 37, 0], [38, 0, 39, 1], [37, 0, 39, 2], [18, 0, 40, 1], [41, 0, 42, 1], [40, 0, 42, 2], [1, 0, 19, 0], [19, 0, 20, 0], [20, 0, 21, 0], [21, 0, 22, 0], [22, 0, 23, 0], [23, 0, 24, 0], [24, 0, 25, 0], [25, 0, 28, 0], [28, 0, 31, 0], [31, 0, 34, 0], [34, 0, 36, 0], [36, 0, 39, 0], [39, 0, 42, 0]]
+}, {
+"frames": [],
+"name": "show_only",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "constant",
+"parameters": {
+&"value": 24
+},
+"position": Vector2(300, 170)
+}, {
+"id": 3,
+"kind": "each",
+"parameters": {},
+"position": Vector2(300, 0)
+}, {
+"id": 4,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Fleet"
+},
+"position": Vector2(600, 680)
+}, {
+"id": 5,
+"kind": "query_method",
+"parameters": {
+&"class": "Entity",
+&"method": "get_child"
+},
+"position": Vector2(600, 510)
+}, {
+"id": 6,
+"kind": "get",
+"parameters": {
+&"name": "index"
+},
+"position": Vector2(600, 340)
+}, {
+"id": 7,
+"kind": "operator",
+"parameters": {
+&"operator": "=="
+},
+"position": Vector2(600, 170)
+}, {
+"id": 8,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "visible"
+},
+"position": Vector2(600, 0)
+}],
+"wires": [[2, 0, 3, 1], [1, 0, 3, 0], [4, 0, 5, 0], [3, 2, 5, 1], [3, 2, 7, 0], [6, 0, 7, 1], [5, 0, 8, 1], [7, 0, 8, 2], [3, 0, 8, 0]]
+}, {
+"frames": [],
+"name": "camera",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {
+&"arguments": [{
+&"name": "delta",
+&"type": 3
+}]
+},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "sequence",
+"parameters": {
+&"pins": 5
+},
+"position": Vector2(300, 0)
+}, {
+"id": 3,
+"kind": "get",
+"parameters": {
+&"name": "car"
+},
+"position": Vector2(3300, 850)
+}, {
+"id": 4,
+"kind": "get",
+"parameters": {
+&"name": "yaw"
+},
+"position": Vector2(1800, 850)
+}, {
+"id": 5,
+"kind": "get",
+"parameters": {
+&"name": "elev"
+},
+"position": Vector2(2100, 680)
+}, {
+"id": 6,
+"kind": "get",
+"parameters": {
+&"name": "dist"
+},
+"position": Vector2(3900, 1360)
+}, {
+"id": 7,
+"kind": "singleton",
+"parameters": {
+&"name": "Input"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 8,
+"kind": "call_method",
+"parameters": {
+&"class": "Input",
+&"method": "get_last_mouse_velocity"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 9,
+"kind": "decompose",
+"parameters": {
+&"type": "Vector2",
+&"pins": 2
+},
+"position": Vector2(1800, 680)
+}, {
+"id": 10,
+"kind": "get",
+"parameters": {
+&"name": "menu"
+},
+"position": Vector2(900, 850)
+}, {
+"id": 11,
+"kind": "operator",
+"parameters": {
+&"operator": "==",
+&"b": false
+},
+"position": Vector2(900, 680)
+}, {
+"id": 12,
+"kind": "singleton",
+"parameters": {
+&"name": "Input"
+},
+"position": Vector2(900, 510)
+}, {
+"id": 13,
+"kind": "query_method",
+"parameters": {
+&"class": "Input",
+&"method": "is_mouse_button_pressed",
+&"argument_0": 1
+},
+"position": Vector2(900, 340)
+}, {
+"id": 14,
+"kind": "operator",
+"parameters": {
+&"operator": "and"
+},
+"position": Vector2(900, 170)
+}, {
+"id": 15,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(900, 0)
+}, {
+"id": 16,
+"kind": "get",
+"parameters": {
+&"name": "drift"
+},
+"position": Vector2(1200, 170)
+}, {
+"id": 17,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(1200, 0)
+}, {
+"id": 18,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": 0.004
+},
+"position": Vector2(1800, 510)
+}, {
+"id": 19,
+"kind": "set",
+"parameters": {
+&"name": "drift",
+&"value": false
+},
+"position": Vector2(1500, 0)
+}, {
+"id": 20,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(1800, 340)
+}, {
+"id": 21,
+"kind": "operator",
+"parameters": {
+&"operator": "-"
+},
+"position": Vector2(1800, 170)
+}, {
+"id": 22,
+"kind": "set",
+"parameters": {
+&"name": "yaw"
+},
+"position": Vector2(1800, 0)
+}, {
+"id": 23,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(2100, 510)
+}, {
+"id": 24,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(2100, 340)
+}, {
+"id": 25,
+"kind": "query_utility",
+"parameters": {
+&"function": "clampf",
+&"argument_1": -0.2,
+&"argument_2": 1.3
+},
+"position": Vector2(2100, 170)
+}, {
+"id": 26,
+"kind": "set",
+"parameters": {
+&"name": "elev"
+},
+"position": Vector2(2100, 0)
+}, {
+"id": 27,
+"kind": "get",
+"parameters": {
+&"name": "swing"
+},
+"position": Vector2(2700, 1530)
+}, {
+"id": 28,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": -2.2
+},
+"position": Vector2(2700, 1360)
+}, {
+"id": 29,
+"kind": "query_utility",
+"parameters": {
+&"function": "exp"
+},
+"position": Vector2(2700, 1190)
+}, {
+"id": 30,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(2400, 170)
+}, {
+"id": 31,
+"kind": "set",
+"parameters": {
+&"name": "swing"
+},
+"position": Vector2(2400, 0)
+}, {
+"id": 32,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": 0.45
+},
+"position": Vector2(2700, 1020)
+}, {
+"id": 33,
+"kind": "query_utility",
+"parameters": {
+&"function": "sin"
+},
+"position": Vector2(2700, 850)
+}, {
+"id": 34,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": 0.22
+},
+"position": Vector2(2700, 680)
+}, {
+"id": 35,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": 0.9
+},
+"position": Vector2(2700, 510)
+}, {
+"id": 36,
+"kind": "operator",
+"parameters": {
+&"operator": "-"
+},
+"position": Vector2(2700, 340)
+}, {
+"id": 37,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"a": 0.62
+},
+"position": Vector2(2700, 170)
+}, {
+"id": 38,
+"kind": "set",
+"parameters": {
+&"name": "yaw"
+},
+"position": Vector2(2700, 0)
+}, {
+"id": 39,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": 0.1
+},
+"position": Vector2(3000, 340)
+}, {
+"id": 40,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"a": 0.11
+},
+"position": Vector2(3000, 170)
+}, {
+"id": 41,
+"kind": "set",
+"parameters": {
+&"name": "elev"
+},
+"position": Vector2(3000, 0)
+}, {
+"id": 42,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "frame"
+},
+"position": Vector2(3300, 680)
+}, {
+"id": 43,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": 0.3
+},
+"position": Vector2(3300, 510)
+}, {
+"id": 44,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"a": 1.0
+},
+"position": Vector2(3300, 340)
+}, {
+"id": 45,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(3300, 170)
+}, {
+"id": 46,
+"kind": "set",
+"parameters": {
+&"name": "dist"
+},
+"position": Vector2(3300, 0)
+}, {
+"id": 47,
+"kind": "input_action",
+"parameters": {
+&"action": "zoom_out",
+&"state": "just_pressed"
+},
+"position": Vector2(3900, 1190)
+}, {
+"id": 48,
+"kind": "select",
+"parameters": {
+&"a": 0.7,
+&"b": 0.0
+},
+"position": Vector2(3900, 1020)
+}, {
+"id": 49,
+"kind": "input_action",
+"parameters": {
+&"action": "zoom_in",
+&"state": "just_pressed"
+},
+"position": Vector2(3900, 850)
+}, {
+"id": 50,
+"kind": "select",
+"parameters": {
+&"a": 0.7,
+&"b": 0.0
+},
+"position": Vector2(3900, 680)
+}, {
+"id": 51,
+"kind": "operator",
+"parameters": {
+&"operator": "-"
+},
+"position": Vector2(3900, 510)
+}, {
+"id": 52,
+"kind": "input_action",
+"parameters": {
+&"action": "zoom_in",
+&"state": "just_pressed"
+},
+"position": Vector2(4200, 680)
+}, {
+"id": 53,
+"kind": "input_action",
+"parameters": {
+&"action": "zoom_out",
+&"state": "just_pressed"
+},
+"position": Vector2(4200, 510)
+}, {
+"id": 54,
+"kind": "operator",
+"parameters": {
+&"operator": "or"
+},
+"position": Vector2(4200, 340)
+}, {
+"id": 55,
+"kind": "operator",
+"parameters": {
+&"operator": "and"
+},
+"position": Vector2(4200, 170)
+}, {
+"id": 56,
+"kind": "set",
+"parameters": {
+&"name": "drift",
+&"value": false
+},
+"position": Vector2(3600, 0)
+}, {
+"id": 57,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(3900, 340)
+}, {
+"id": 58,
+"kind": "query_utility",
+"parameters": {
+&"function": "clampf",
+&"argument_1": 2.6,
+&"argument_2": 10.0
+},
+"position": Vector2(3900, 170)
+}, {
+"id": 59,
+"kind": "set",
+"parameters": {
+&"name": "dist"
+},
+"position": Vector2(3900, 0)
+}, {
+"id": 60,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(4200, 0)
+}, {
+"id": 61,
+"kind": "query_utility",
+"parameters": {
+&"function": "clampf",
+&"argument_1": 2.6,
+&"argument_2": 10.0
+},
+"position": Vector2(4500, 170)
+}, {
+"id": 62,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "mid"
+},
+"position": Vector2(4800, 1700)
+}, {
+"id": 63,
+"kind": "get",
+"parameters": {
+&"name": "shift"
+},
+"position": Vector2(5100, 850)
+}, {
+"id": 64,
+"kind": "get",
+"parameters": {
+&"name": "menu"
+},
+"position": Vector2(5100, 680)
+}, {
+"id": 65,
+"kind": "select",
+"parameters": {
+&"a": 1.0,
+&"b": 0.0
+},
+"position": Vector2(5100, 510)
+}, {
+"id": 66,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": 2.0
+},
+"position": Vector2(5100, 340)
+}, {
+"id": 67,
+"kind": "query_utility",
+"parameters": {
+&"function": "move_toward"
+},
+"position": Vector2(5100, 170)
+}, {
+"id": 68,
+"kind": "set",
+"parameters": {
+&"name": "dist"
+},
+"position": Vector2(4500, 0)
+}, {
+"id": 69,
+"kind": "operator",
+"parameters": {
+&"operator": "-",
+&"a": 0.35
+},
+"position": Vector2(4800, 1530)
+}, {
+"id": 70,
+"kind": "operator",
+"parameters": {
+&"operator": "/"
+},
+"position": Vector2(4800, 1360)
+}, {
+"id": 71,
+"kind": "query_utility",
+"parameters": {
+&"function": "clampf",
+&"argument_1": -1.0,
+&"argument_2": 1.0
+},
+"position": Vector2(4800, 1190)
+}, {
+"id": 72,
+"kind": "query_utility",
+"parameters": {
+&"function": "asin"
+},
+"position": Vector2(4800, 1020)
+}, {
+"id": 73,
+"kind": "operator",
+"parameters": {
+&"operator": "-",
+&"a": 5.2
+},
+"position": Vector2(4800, 850)
+}, {
+"id": 74,
+"kind": "operator",
+"parameters": {
+&"operator": "/"
+},
+"position": Vector2(4800, 680)
+}, {
+"id": 75,
+"kind": "query_utility",
+"parameters": {
+&"function": "clampf",
+&"argument_1": -1.0,
+&"argument_2": 1.0
+},
+"position": Vector2(4800, 510)
+}, {
+"id": 76,
+"kind": "query_utility",
+"parameters": {
+&"function": "asin"
+},
+"position": Vector2(4800, 340)
+}, {
+"id": 77,
+"kind": "query_utility",
+"parameters": {
+&"function": "clampf"
+},
+"position": Vector2(4800, 170)
+}, {
+"id": 78,
+"kind": "set",
+"parameters": {
+&"name": "elev"
+},
+"position": Vector2(4800, 0)
+}, {
+"id": 79,
+"kind": "set",
+"parameters": {
+&"name": "shift"
+},
+"position": Vector2(5100, 0)
+}, {
+"id": 80,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Rig"
+},
+"position": Vector2(5400, 510)
+}, {
+"id": 81,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "mid"
+},
+"position": Vector2(5400, 340)
+}, {
+"id": 82,
+"kind": "compose",
+"parameters": {
+&"type": "Vector3",
+&"pins": 3,
+&"argument0": 0.0,
+&"argument2": -16.0
+},
+"position": Vector2(5400, 170)
+}, {
+"id": 83,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "position"
+},
+"position": Vector2(5400, 0)
+}, {
+"id": 84,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Rig"
+},
+"position": Vector2(5700, 340)
+}, {
+"id": 85,
+"kind": "compose",
+"parameters": {
+&"type": "Vector3",
+&"pins": 3,
+&"argument0": 0.0,
+&"argument2": 0.0
+},
+"position": Vector2(5700, 170)
+}, {
+"id": 86,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "rotation"
+},
+"position": Vector2(5700, 0)
+}, {
+"id": 87,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Rig/Pitch"
+},
+"position": Vector2(6000, 510)
+}, {
+"id": 88,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": -1.0
+},
+"position": Vector2(6000, 340)
+}, {
+"id": 89,
+"kind": "compose",
+"parameters": {
+&"type": "Vector3",
+&"pins": 3,
+&"argument1": 0.0,
+&"argument2": 0.0
+},
+"position": Vector2(6000, 170)
+}, {
+"id": 90,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "rotation"
+},
+"position": Vector2(6000, 0)
+}, {
+"id": 91,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Rig/Pitch/Camera"
+},
+"position": Vector2(6300, 340)
+}, {
+"id": 92,
+"kind": "compose",
+"parameters": {
+&"type": "Vector3",
+&"pins": 3,
+&"argument0": 0.0,
+&"argument1": 0.0
+},
+"position": Vector2(6300, 170)
+}, {
+"id": 93,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "position"
+},
+"position": Vector2(6300, 0)
+}, {
+"id": 94,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Rig/Pitch/Camera"
+},
+"position": Vector2(6600, 680)
+}, {
+"id": 95,
+"kind": "get",
+"parameters": {
+&"name": "shift"
+},
+"position": Vector2(6600, 510)
+}, {
+"id": 96,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": -0.3
+},
+"position": Vector2(6600, 340)
+}, {
+"id": 97,
+"kind": "operator",
+"parameters": {
+&"operator": "*"
+},
+"position": Vector2(6600, 170)
+}, {
+"id": 98,
+"kind": "set_property",
+"parameters": {
+&"class": "Camera3D",
+&"property": "h_offset"
+},
+"position": Vector2(6600, 0)
+}],
+"wires": [[1, 0, 2, 0], [7, 0, 8, 1], [8, 1, 9, 0], [10, 0, 11, 0], [12, 0, 13, 0], [11, 0, 14, 0], [13, 0, 14, 1], [14, 0, 15, 1], [16, 0, 17, 1], [1, 1, 18, 0], [2, 0, 8, 0], [8, 0, 15, 0], [9, 0, 20, 0], [18, 0, 20, 1], [4, 0, 21, 0], [20, 0, 21, 1], [21, 0, 22, 1], [9, 1, 23, 0], [18, 0, 23, 1], [5, 0, 24, 0], [23, 0, 24, 1], [24, 0, 25, 0], [25, 0, 26, 1], [15, 0, 19, 0], [19, 0, 22, 0], [22, 0, 26, 0], [15, 1, 17, 0], [27, 0, 28, 0], [28, 0, 29, 0], [27, 0, 30, 0], [1, 1, 30, 1], [30, 0, 31, 1], [27, 0, 32, 0], [32, 0, 33, 0], [33, 0, 34, 0], [29, 0, 35, 0], [34, 0, 36, 0], [35, 0, 36, 1], [36, 0, 37, 1], [37, 0, 38, 1], [29, 0, 39, 0], [39, 0, 40, 1], [40, 0, 41, 1], [3, 0, 42, 0], [29, 0, 43, 0], [43, 0, 44, 1], [42, 0, 45, 0], [44, 0, 45, 1], [45, 0, 46, 1], [17, 0, 31, 0], [31, 0, 38, 0], [38, 0, 41, 0], [41, 0, 46, 0], [47, 0, 48, 0], [49, 0, 50, 0], [48, 0, 51, 0], [50, 0, 51, 1], [52, 0, 54, 0], [53, 0, 54, 1], [11, 0, 55, 0], [54, 0, 55, 1], [6, 0, 57, 0], [51, 0, 57, 1], [57, 0, 58, 0], [58, 0, 59, 1], [55, 0, 60, 1], [60, 0, 56, 0], [56, 0, 59, 0], [2, 1, 60, 0], [6, 0, 61, 0], [3, 0, 62, 0], [64, 0, 65, 0], [1, 1, 66, 0], [63, 0, 67, 0], [65, 0, 67, 1], [66, 0, 67, 2], [61, 0, 68, 1], [62, 0, 69, 1], [69, 0, 70, 0], [61, 0, 70, 1], [70, 0, 71, 0], [71, 0, 72, 0], [62, 0, 73, 1], [73, 0, 74, 0], [61, 0, 74, 1], [74, 0, 75, 0], [75, 0, 76, 0], [5, 0, 77, 0], [72, 0, 77, 1], [76, 0, 77, 2], [77, 0, 78, 1], [67, 0, 79, 1], [2, 2, 68, 0], [68, 0, 78, 0], [78, 0, 79, 0], [3, 0, 81, 0], [81, 0, 82, 1], [80, 0, 83, 1], [82, 0, 83, 2], [4, 0, 85, 1], [84, 0, 86, 1], [85, 0, 86, 2], [2, 3, 83, 0], [83, 0, 86, 0], [5, 0, 88, 0], [88, 0, 89, 0], [87, 0, 90, 1], [89, 0, 90, 2], [6, 0, 92, 2], [91, 0, 93, 1], [92, 0, 93, 2], [95, 0, 96, 0], [96, 0, 97, 0], [6, 0, 97, 1], [94, 0, 98, 1], [97, 0, 98, 2], [2, 4, 90, 0], [90, 0, 93, 0], [93, 0, 98, 0]]
+}, {
+"frames": [],
+"name": "keys",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "get",
+"parameters": {
+&"name": "index"
+},
+"position": Vector2(300, 340)
+}, {
+"id": 3,
+"kind": "get",
+"parameters": {
+&"name": "menu"
+},
+"position": Vector2(600, 680)
+}, {
+"id": 4,
+"kind": "operator",
+"parameters": {
+&"operator": "==",
+&"b": false
+},
+"position": Vector2(600, 510)
+}, {
+"id": 5,
+"kind": "input_action",
+"parameters": {
+&"action": "move_left",
+&"state": "just_pressed"
+},
+"position": Vector2(600, 340)
+}, {
+"id": 6,
+"kind": "operator",
+"parameters": {
+&"operator": "and"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 7,
+"kind": "operator",
+"parameters": {
+&"operator": "-",
+&"b": 1
+},
+"position": Vector2(300, 170)
+}, {
+"id": 8,
+"kind": "call_function",
+"parameters": {
+&"function": "select",
+&"pins": 1
+},
+"position": Vector2(300, 0)
+}, {
+"id": 9,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(600, 0)
+}, {
+"id": 10,
+"kind": "operator",
+"parameters": {
+&"operator": "==",
+&"b": false
+},
+"position": Vector2(1200, 510)
+}, {
+"id": 11,
+"kind": "input_action",
+"parameters": {
+&"action": "move_right",
+&"state": "just_pressed"
+},
+"position": Vector2(1200, 340)
+}, {
+"id": 12,
+"kind": "operator",
+"parameters": {
+&"operator": "and"
+},
+"position": Vector2(1200, 170)
+}, {
+"id": 13,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"b": 1
+},
+"position": Vector2(900, 170)
+}, {
+"id": 14,
+"kind": "call_function",
+"parameters": {
+&"function": "select",
+&"pins": 1
+},
+"position": Vector2(900, 0)
+}, {
+"id": 15,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(1200, 0)
+}, {
+"id": 16,
+"kind": "input_action",
+"parameters": {
+&"action": "start",
+&"state": "just_pressed"
+},
+"position": Vector2(1800, 340)
+}, {
+"id": 17,
+"kind": "operator",
+"parameters": {
+&"operator": "and"
+},
+"position": Vector2(1800, 170)
+}, {
+"id": 18,
+"kind": "call_function",
+"parameters": {
+&"function": "enter"
+},
+"position": Vector2(1500, 0)
+}, {
+"id": 19,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(1800, 0)
+}, {
+"id": 20,
+"kind": "operator",
+"parameters": {
+&"operator": "==",
+&"b": false
+},
+"position": Vector2(2400, 510)
+}, {
+"id": 21,
+"kind": "input_action",
+"parameters": {
+&"action": "menu",
+&"state": "just_pressed"
+},
+"position": Vector2(2400, 340)
+}, {
+"id": 22,
+"kind": "operator",
+"parameters": {
+&"operator": "and"
+},
+"position": Vector2(2400, 170)
+}, {
+"id": 23,
+"kind": "call_function",
+"parameters": {
+&"function": "open"
+},
+"position": Vector2(2100, 0)
+}, {
+"id": 24,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(2400, 0)
+}, {
+"id": 25,
+"kind": "sequence",
+"parameters": {
+&"pins": 4
+},
+"position": Vector2(2700, 0)
+}],
+"wires": [[3, 0, 4, 0], [4, 0, 6, 0], [5, 0, 6, 1], [2, 0, 7, 0], [7, 0, 8, 2], [6, 0, 9, 1], [9, 0, 8, 0], [3, 0, 10, 0], [10, 0, 12, 0], [11, 0, 12, 1], [2, 0, 13, 0], [13, 0, 14, 2], [12, 0, 15, 1], [15, 0, 14, 0], [3, 0, 17, 0], [16, 0, 17, 1], [17, 0, 19, 1], [19, 0, 18, 0], [3, 0, 20, 0], [20, 0, 22, 0], [21, 0, 22, 1], [22, 0, 24, 1], [24, 0, 23, 0], [1, 0, 25, 0], [25, 0, 9, 0], [25, 1, 15, 0], [25, 2, 19, 0], [25, 3, 24, 0]]
+}, {
+"frames": [],
+"name": "fx_rig",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "get",
+"parameters": {
+&"name": "car"
+},
+"position": Vector2(300, 1020)
+}, {
+"id": 3,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "rear"
+},
+"position": Vector2(300, 850)
+}, {
+"id": 4,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "lampx"
+},
+"position": Vector2(600, 850)
+}, {
+"id": 5,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "lampz"
+},
+"position": Vector2(600, 680)
+}, {
+"id": 6,
+"kind": "query_method",
+"parameters": {
+&"class": "Object",
+&"method": "get_meta",
+&"argument_0": "tail"
+},
+"position": Vector2(300, 680)
+}, {
+"id": 7,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": -1.0
+},
+"position": Vector2(300, 510)
+}, {
+"id": 8,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Fx/Tail"
+},
+"position": Vector2(300, 340)
+}, {
+"id": 9,
+"kind": "compose",
+"parameters": {
+&"type": "Vector3",
+&"pins": 3,
+&"argument0": 0.0
+},
+"position": Vector2(300, 170)
+}, {
+"id": 10,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "position"
+},
+"position": Vector2(300, 0)
+}, {
+"id": 11,
+"kind": "operator",
+"parameters": {
+&"operator": "*",
+&"b": -1.0
+},
+"position": Vector2(600, 510)
+}, {
+"id": 12,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Fx/Left lamp"
+},
+"position": Vector2(600, 340)
+}, {
+"id": 13,
+"kind": "compose",
+"parameters": {
+&"type": "Vector3",
+&"pins": 3,
+&"argument1": 0.7
+},
+"position": Vector2(600, 170)
+}, {
+"id": 14,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "position"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 15,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Fx/Right lamp"
+},
+"position": Vector2(900, 340)
+}, {
+"id": 16,
+"kind": "compose",
+"parameters": {
+&"type": "Vector3",
+&"pins": 3,
+&"argument1": 0.7
+},
+"position": Vector2(900, 170)
+}, {
+"id": 17,
+"kind": "set_property",
+"parameters": {
+&"class": "Entity3D",
+&"property": "position"
+},
+"position": Vector2(900, 0)
+}],
+"wires": [[2, 0, 3, 0], [2, 0, 4, 0], [2, 0, 5, 0], [2, 0, 6, 0], [3, 0, 7, 0], [6, 0, 9, 1], [7, 0, 9, 2], [8, 0, 10, 1], [9, 0, 10, 2], [4, 0, 11, 0], [11, 0, 13, 0], [5, 0, 13, 2], [12, 0, 14, 1], [13, 0, 14, 2], [4, 0, 16, 0], [5, 0, 16, 2], [15, 0, 17, 1], [16, 0, 17, 2], [1, 0, 10, 0], [10, 0, 14, 0], [14, 0, 17, 0]]
+}, {
+"frames": [],
+"name": "open",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "set",
+"parameters": {
+&"name": "menu",
+&"value": true
+},
+"position": Vector2(300, 0)
+}, {
+"id": 3,
+"kind": "set",
+"parameters": {
+&"name": "ticker",
+&"value": 0.0
+},
+"position": Vector2(600, 0)
+}, {
+"id": 4,
+"kind": "set",
+"parameters": {
+&"name": "drift",
+&"value": true
+},
+"position": Vector2(900, 0)
+}, {
+"id": 5,
+"kind": "set",
+"parameters": {
+&"name": "swing",
+&"value": 0.0
+},
+"position": Vector2(1200, 0)
+}, {
+"id": 6,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu"
+},
+"position": Vector2(1500, 170)
+}, {
+"id": 7,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasLayer",
+&"property": "visible",
+&"value": true
+},
+"position": Vector2(1500, 0)
+}, {
+"id": 8,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Screen"
+},
+"position": Vector2(1800, 170)
+}, {
+"id": 9,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasLayer",
+&"property": "visible",
+&"value": false
+},
+"position": Vector2(1800, 0)
+}, {
+"id": 10,
+"kind": "call_function",
+"parameters": {
+&"function": "page_Panel"
+},
+"position": Vector2(2100, 0)
+}],
+"wires": [[6, 0, 7, 1], [8, 0, 9, 1], [1, 0, 2, 0], [2, 0, 3, 0], [3, 0, 4, 0], [4, 0, 5, 0], [5, 0, 7, 0], [7, 0, 9, 0], [9, 0, 10, 0]]
+}, {
+"frames": [],
+"name": "enter",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "set",
+"parameters": {
+&"name": "menu",
+&"value": false
+},
+"position": Vector2(300, 0)
+}, {
+"id": 3,
+"kind": "set",
+"parameters": {
+&"name": "drift",
+&"value": true
+},
+"position": Vector2(600, 0)
+}, {
+"id": 4,
+"kind": "set",
+"parameters": {
+&"name": "swing",
+&"value": 0.0
+},
+"position": Vector2(900, 0)
+}, {
+"id": 5,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu"
+},
+"position": Vector2(1200, 170)
+}, {
+"id": 6,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasLayer",
+&"property": "visible",
+&"value": false
+},
+"position": Vector2(1200, 0)
+}, {
+"id": 7,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Screen"
+},
+"position": Vector2(1500, 170)
+}, {
+"id": 8,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasLayer",
+&"property": "visible",
+&"value": true
+},
+"position": Vector2(1500, 0)
+}],
+"wires": [[5, 0, 6, 1], [7, 0, 8, 1], [1, 0, 2, 0], [2, 0, 3, 0], [3, 0, 4, 0], [4, 0, 6, 0], [6, 0, 8, 0]]
+}, {
+"frames": [],
+"name": "page_Panel",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Panel"
+},
+"position": Vector2(300, 170)
+}, {
+"id": 3,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasItem",
+&"property": "visible",
+&"value": true
+},
+"position": Vector2(300, 0)
+}, {
+"id": 4,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Controls"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 5,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasItem",
+&"property": "visible",
+&"value": false
+},
+"position": Vector2(600, 0)
+}],
+"wires": [[2, 0, 3, 1], [4, 0, 5, 1], [1, 0, 3, 0], [3, 0, 5, 0]]
+}, {
+"frames": [],
+"name": "page_Controls",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Panel"
+},
+"position": Vector2(300, 170)
+}, {
+"id": 3,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasItem",
+&"property": "visible",
+&"value": false
+},
+"position": Vector2(300, 0)
+}, {
+"id": 4,
+"kind": "entity_at_path",
+"parameters": {
+&"path": "../Menu/Controls"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 5,
+"kind": "set_property",
+"parameters": {
+&"class": "CanvasItem",
+&"property": "visible",
+&"value": true
+},
+"position": Vector2(600, 0)
+}],
+"wires": [[2, 0, 3, 1], [4, 0, 5, 1], [1, 0, 3, 0], [3, 0, 5, 0]]
+}, {
+"frames": [],
+"name": "leave",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "stage",
+"parameters": {},
+"position": Vector2(300, 170)
+}, {
+"id": 3,
+"kind": "call_method",
+"parameters": {
+&"class": "Stage",
+&"method": "quit"
+},
+"position": Vector2(300, 0)
+}],
+"wires": [[2, 0, 3, 1], [1, 0, 3, 0]]
+}, {
+"frames": [],
+"name": "attract",
+"steps": [{
+"id": 1,
+"kind": "entry",
+"parameters": {
+&"arguments": [{
+&"name": "delta",
+&"type": 3
+}]
+},
+"position": Vector2(0, 0)
+}, {
+"id": 2,
+"kind": "get",
+"parameters": {
+&"name": "ticker"
+},
+"position": Vector2(300, 340)
+}, {
+"id": 3,
+"kind": "operator",
+"parameters": {
+&"operator": ">",
+&"b": 6.0
+},
+"position": Vector2(300, 170)
+}, {
+"id": 4,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(300, 0)
+}, {
+"id": 5,
+"kind": "get",
+"parameters": {
+&"name": "menu"
+},
+"position": Vector2(900, 170)
+}, {
+"id": 6,
+"kind": "get",
+"parameters": {
+&"name": "ticker"
+},
+"position": Vector2(600, 340)
+}, {
+"id": 7,
+"kind": "operator",
+"parameters": {
+&"operator": "+"
+},
+"position": Vector2(600, 170)
+}, {
+"id": 8,
+"kind": "set",
+"parameters": {
+&"name": "ticker"
+},
+"position": Vector2(600, 0)
+}, {
+"id": 9,
+"kind": "branch",
+"parameters": {},
+"position": Vector2(900, 0)
+}, {
+"id": 10,
+"kind": "get",
+"parameters": {
+&"name": "index"
+},
+"position": Vector2(1200, 340)
+}, {
+"id": 11,
+"kind": "operator",
+"parameters": {
+&"operator": "+",
+&"b": 1
+},
+"position": Vector2(1200, 170)
+}, {
+"id": 12,
+"kind": "call_function",
+"parameters": {
+&"function": "select",
+&"pins": 1
+},
+"position": Vector2(1200, 0)
+}],
+"wires": [[2, 0, 3, 0], [3, 0, 4, 1], [6, 0, 7, 0], [1, 1, 7, 1], [7, 0, 8, 1], [5, 0, 9, 1], [9, 0, 8, 0], [8, 0, 4, 0], [1, 0, 9, 0], [10, 0, 11, 0], [11, 0, 12, 2], [4, 0, 12, 0]]
+}]
+variables = [{
+"default": true,
+"exported": false,
+"name": "drift",
+"type": 1
+}, {
+"default": 0,
+"exported": false,
+"name": "index",
+"type": 2
+}, {
+"default": null,
+"exported": false,
+"name": "car",
+"type": 24
+}, {
+"default": 0.62,
+"exported": false,
+"name": "yaw",
+"type": 3
+}, {
+"default": 0.11,
+"exported": false,
+"name": "elev",
+"type": 3
+}, {
+"default": 5.0,
+"exported": false,
+"name": "dist",
+"type": 3
+}, {
+"default": 0.0,
+"exported": false,
+"name": "swing",
+"type": 3
+}, {
+"default": true,
+"exported": false,
+"name": "menu",
+"type": 1
+}, {
+"default": 0.0,
+"exported": false,
+"name": "ticker",
+"type": 3
+}, {
+"default": 1.0,
+"exported": false,
+"name": "shift",
+"type": 3
+}]
+base_type = &"Entity"
